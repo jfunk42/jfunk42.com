@@ -1,5 +1,106 @@
 [
   {
+    "title": "Space Station Science Lifecycles: Sample Return, Instrument Retirement, and Deep-Space Biological Modeling",
+    "publishedAt": "2026-11-18",
+    "description": "An examination of International Space Station research infrastructure, highlighting sample returns on returning spacecraft, instrument decommissioning after extended missions, and biological modeling of deep-space stressors.",
+    "tags": [
+      "Space Station",
+      "NICER",
+      "SpaceX",
+      "Space Biology"
+    ],
+    "questions": [
+      {
+        "question": "Which payload attached to the International Space Station officially concluded its science operations on November 17, 2026, following an eight-year tenure?",
+        "choices": [
+          {
+            "text": "NICER (Neutron star Interior Composition Explorer)",
+            "correct": true,
+            "explanation": "NASA officially announced that science operations for NICER ended on November 17, 2026, concluding an eight-year operational history on the space station.",
+            "source": {
+              "label": "NICER Status Updates",
+              "url": "https://www.nasa.gov/missions/station/nicer-status-updates/"
+            }
+          },
+          {
+            "text": "Alpha Magnetic Spectrometer",
+            "correct": false,
+            "explanation": "The podcast explicitly highlights NICER as the instrument ending its science operations on November 17, 2026, after operating six and a half years beyond its primary mission window."
+          },
+          {
+            "text": "SpaceX Dragon Resupply Vehicle",
+            "correct": false,
+            "explanation": "SpaceX Dragon is the uncrewed cargo transport spacecraft responsible for sample returns, not the attached astrophysics telescope concluding an eight-year observation tenure."
+          },
+          {
+            "text": "BPS Digital AVATAR Instrument",
+            "correct": false,
+            "explanation": "The BPS Digital AVATAR Challenge is a biological modeling crowdsourcing initiative, not an attached observational instrument on the space station exterior."
+          }
+        ]
+      },
+      {
+        "question": "What key operational condition can delay the scheduled undocking of the 35th SpaceX resupply mission spacecraft from the Harmony module's space-facing port?",
+        "choices": [
+          {
+            "text": "Adverse atmospheric weather conditions at the Earth recovery site",
+            "correct": true,
+            "explanation": "The scheduled departure of the Dragon capsule is explicitly subject to favorable weather conditions at the splashdown and recovery zone on Earth.",
+            "source": {
+              "label": "NASA to Cover 35th SpaceX Resupply Mission Space Station Departure",
+              "url": "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/"
+            }
+          },
+          {
+            "text": "Required manual maneuvering by onboard space station crew members",
+            "correct": false,
+            "explanation": "The spacecraft departure is an uncrewed event that utilizes automated proximity operations rather than manual piloting by station astronauts."
+          },
+          {
+            "text": "Complete solar occlusion during orbital shadow passage",
+            "correct": false,
+            "explanation": "Undocking timing is targeted for 11:05 a.m. EST based on Earth splashdown weather considerations, not solar positioning or station shadow passes."
+          },
+          {
+            "text": "Shutdown of all telemetry servers aboard the space station",
+            "correct": false,
+            "explanation": "Digital telemetry continues streaming via radio channels independently; server shutdowns are not required prior to spacecraft undocking."
+          }
+        ]
+      },
+      {
+        "question": "Which four spaceflight environmental stressors are targeted for predictive computational modeling in the BPS Digital AVATAR Challenge?",
+        "choices": [
+          {
+            "text": "Microgravity, ionizing radiation, low magnetic fields, and elevated carbon dioxide",
+            "correct": true,
+            "explanation": "NASA's Space Biology Program explicitly framed the BPS Digital AVATAR Challenge around microgravity, ionizing radiation, low magnetic fields, and elevated levels of carbon dioxide.",
+            "source": {
+              "label": "BPS Digital AVATAR Challenge",
+              "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/bps-digital-avatar-challenge/"
+            }
+          },
+          {
+            "text": "Microgravity, extreme vacuum exposure, solar glare, and nitrogen toxicity",
+            "correct": false,
+            "explanation": "The challenge specifically focuses on microgravity, ionizing radiation, low magnetic fields, and elevated carbon dioxide, rather than vacuum exposure or solar glare."
+          },
+          {
+            "text": "Hypergravity, micrometeoroid dust, atmospheric high pressure, and heavy metal toxicity",
+            "correct": false,
+            "explanation": "The four primary environmental forces outlined for digital avatar modeling are microgravity, ionizing radiation, low magnetic fields, and elevated carbon dioxide."
+          },
+          {
+            "text": "Acoustic vibration, thermal cycling, low oxygen concentrations, and artificial gravity",
+            "correct": false,
+            "explanation": "While spaceflight presents varied challenges, the specific four stressors framed by the BPS Digital AVATAR Challenge are microgravity, ionizing radiation, low magnetic fields, and elevated carbon dioxide."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-18-09.html"
+  },
+  {
     "title": "Mapping Dark Matter with Cosmic Lenses: From Euclid's Discovery to Hubble and Roman",
     "publishedAt": "2026-11-16",
     "description": "Recent observational releases from the dark matter-hunting Euclid satellite and the Hubble Space Telescope illustrate how gravitational lenses serve as natural magnifying glasses to map invisible mass and guide upcoming targets for the Nancy Grace Roman Space Telescope.",
