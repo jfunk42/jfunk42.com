@@ -1,5 +1,106 @@
 [
   {
+    "title": "Pushing Cosmic Frontiers: From Voyager\u2019s One Light-Day Milestone to Accelerated Pulsar Discovery",
+    "publishedAt": "2026-11-20",
+    "description": "NASA's Voyager 1 has reached a historic distance of one light-day from Earth, while open data from the Fermi space mission has enabled scientists to discover elusive pulsars roughly a million times faster than prior techniques.",
+    "tags": [
+      "Voyager 1",
+      "Fermi Mission",
+      "Pulsars",
+      "Astrophysics"
+    ],
+    "questions": [
+      {
+        "question": "What is the total round-trip signal latency for flight controllers communicating with Voyager 1 now that it is one light-day away from Earth?",
+        "choices": [
+          {
+            "text": "48 hours, because light takes 24 hours to travel one way across the distance and another 24 hours to return.",
+            "correct": true,
+            "explanation": "Because one light-day is the distance light travels in 24 hours, a radio command takes 24 hours to reach Voyager 1 and telemetry takes another 24 hours to return to Earth, creating a 48-hour total turnaround loop.",
+            "source": {
+              "label": "NASA\u2019s Voyager 1 Makes History Reaching One Light-Day From Earth",
+              "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+            }
+          },
+          {
+            "text": "24 hours, because return signals travel through space at double the speed of incoming commands.",
+            "correct": false,
+            "explanation": "Radio signals travel at the speed of light in both directions, so the 24-hour travel time applies to each leg of the journey, resulting in a 48-hour round trip rather than 24 hours."
+          },
+          {
+            "text": "12 hours, because the spacecraft's automated systems immediately reflect incoming telemetry.",
+            "correct": false,
+            "explanation": "The signal latency is dictated by the speed of light across 16.1 billion miles (25.9 billion kilometers), requiring 24 hours each way regardless of internal processing speed."
+          },
+          {
+            "text": "72 hours, because ground controllers are required to pause 24 hours between sending commands.",
+            "correct": false,
+            "explanation": "The total turnaround loop is 48 hours based strictly on the light-travel time of 24 hours out and 24 hours back; there is no required 24-hour administrative delay."
+          }
+        ]
+      },
+      {
+        "question": "By roughly what factor does the new analytical method using open data from NASA's Fermi mission accelerate the discovery of hard-to-find pulsars?",
+        "choices": [
+          {
+            "text": "1,000 times faster",
+            "correct": false,
+            "explanation": "The new search method speeds up the extraction of pulsar signatures by approximately one million times, not one thousand times."
+          },
+          {
+            "text": "10,000 times faster",
+            "correct": false,
+            "explanation": "A speedup of 10,000 times understates the breakthrough; the international team achieved a speedup of roughly one million times."
+          },
+          {
+            "text": "1,000,000 times faster",
+            "correct": true,
+            "explanation": "By leveraging publicly accessible data from NASA's Fermi mission, researchers created an optimized computational pipeline that extracts faint pulsar signals roughly one million times faster than prior techniques.",
+            "source": {
+              "label": "NASA Science Data Powers New Method to Discover Hard-to-Find Pulsars",
+              "url": "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/"
+            }
+          },
+          {
+            "text": "10,000,000 times faster",
+            "correct": false,
+            "explanation": "The transcript and approved sources specify an acceleration factor of roughly one million times (six orders of magnitude), not ten million times."
+          }
+        ]
+      },
+      {
+        "question": "Which entry title was used by NASA's Astronomy Picture of the Day (APOD) on November 20th to highlight Voyager 1 reaching one light-day from Earth?",
+        "choices": [
+          {
+            "text": "Interstellar Pioneer",
+            "correct": false,
+            "explanation": "The APOD feature on November 20th was titled 'V-G-R', not 'Interstellar Pioneer'."
+          },
+          {
+            "text": "V-G-R",
+            "correct": true,
+            "explanation": "NASA's Astronomy Picture of the Day commemorated Voyager 1 reaching one light-day from Earth on November 20th under the title 'V-G-R'.",
+            "source": {
+              "label": "APOD: 2026 November 20 \u2013 V-G-R",
+              "url": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/"
+            }
+          },
+          {
+            "text": "One Light-Day",
+            "correct": false,
+            "explanation": "Although the entry celebrated Voyager 1 reaching one light-day from Earth, the actual APOD feature title was 'V-G-R'."
+          },
+          {
+            "text": "Heliosphere Boundary",
+            "correct": false,
+            "explanation": "The specific title of the APOD post on November 20th was 'V-G-R', not 'Heliosphere Boundary'."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-20-09.html"
+  },
+  {
     "title": "Space Station Science Lifecycles: Sample Return, Instrument Retirement, and Deep-Space Biological Modeling",
     "publishedAt": "2026-11-18",
     "description": "An examination of International Space Station research infrastructure, highlighting sample returns on returning spacecraft, instrument decommissioning after extended missions, and biological modeling of deep-space stressors.",

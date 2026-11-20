@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Wed, 18 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Pushing Cosmic Frontiers: From Voyager’s One Light-Day Milestone to Accelerated Pulsar Discovery</title>
+      <description><![CDATA[NASA's Voyager 1 has reached a historic distance of one light-day from Earth, while open data from the Fermi space mission has enabled scientists to discover elusive pulsars roughly a million times faster than prior techniques.]]></description>
+      <content:encoded><![CDATA[<p>NASA&#x27;s Voyager 1 has reached a historic distance of one light-day from Earth, while open data from the Fermi space mission has enabled scientists to discover elusive pulsars roughly a million times faster than prior techniques.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Pushing%20Cosmic%20Frontiers%3A%20From%20Voyager%E2%80%99s%20One%20Light-Day%20Milestone%20to%20Accelerated%20Pulsar%20Discovery">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-20-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Pushing%20Cosmic%20Frontiers%3A%20From%20Voyager%E2%80%99s%20One%20Light-Day%20Milestone%20to%20Accelerated%20Pulsar%20Discovery</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-11-20-09</guid>
+      <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-11-20-09.mp3" length="12057357" type="audio/mpeg"/>
+      <itunes:title>Pushing Cosmic Frontiers: From Voyager’s One Light-Day Milestone to Accelerated Pulsar Discovery</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-11-20-09-cover.png"/>
+    </item>
 
     <item>
       <title>Space Station Science Lifecycles: Sample Return, Instrument Retirement, and Deep-Space Biological Modeling</title>
