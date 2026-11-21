@@ -1,5 +1,106 @@
 [
   {
+    "title": "Atmospheric Phenomena and Surface Drilling: NASA's Curiosity in Gale Crater",
+    "publishedAt": "2026-11-21",
+    "description": "NASA's Curiosity Mars rover continues its mission in Gale Crater, documenting seasonal drifting twilight clouds in the atmosphere and cataloging 49 drill holes used to analyze surface rock composition.",
+    "tags": [
+      "Mars",
+      "Curiosity Rover",
+      "Gale Crater",
+      "Planetary Science"
+    ],
+    "questions": [
+      {
+        "question": "How did NASA's Curiosity rover observe drifting twilight clouds over Gale Crater on sol 5061?",
+        "choices": [
+          {
+            "text": "It pointed its navigation cameras toward the sky shortly after sunset to capture sunlight illuminating high-altitude clouds during the Martian fall.",
+            "correct": true,
+            "explanation": "On sol 5061 (October 31, 2026), Curiosity used its navigation cameras post-sunset when high-altitude clouds were illuminated against the darkening sky during a short seasonal fall window over Gale Crater.",
+            "source": {
+              "label": "Curiosity Spots Drifting Twilight Clouds",
+              "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/"
+            }
+          },
+          {
+            "text": "It used its rotary-percussive drill to collect volatile cloud particles directly from the sky at midday.",
+            "correct": false,
+            "explanation": "The rover's drill is mounted on its robotic arm and is used to pulverize surface rock, not to collect atmospheric cloud particles at midday."
+          },
+          {
+            "text": "It relied on internal instruments in its belly to measure cloud density during sunrise.",
+            "correct": false,
+            "explanation": "The instruments inside the rover's belly process pulverized rock powder, whereas twilight clouds were observed overhead after sunset using navigation cameras."
+          },
+          {
+            "text": "It captured panoramic daylight video continuously across several weeks during the Martian spring.",
+            "correct": false,
+            "explanation": "The observation took place post-sunset during the Martian fall using navigation cameras, not during daylight across several weeks in the spring."
+          }
+        ]
+      },
+      {
+        "question": "How does Curiosity prepare surface rock targets for elemental and compositional analysis?",
+        "choices": [
+          {
+            "text": "A drill on its robotic arm pulverizes target rock into powder, which is deposited into scientific instruments inside the rover's belly.",
+            "correct": true,
+            "explanation": "Curiosity uses a specialized rotary-percussive drill mounted on its robotic arm to pulverize solid rock into fine powder, which is then transferred into internal belly instruments for chemical analysis.",
+            "source": {
+              "label": "NASA\u2019s Curiosity Mars Rover Collects Samples",
+              "url": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/"
+            }
+          },
+          {
+            "text": "Its robotic arm extracts intact cylindrical core samples and scans them visually on the surface.",
+            "correct": false,
+            "explanation": "Curiosity pulverizes the target rock into fine powder rather than extracting intact core samples."
+          },
+          {
+            "text": "Navigation cameras on the rover mast perform laser spectroscopy directly on undisturbed surface dust.",
+            "correct": false,
+            "explanation": "Compositional testing is performed by delivering pulverized rock powder into scientific instruments located inside the rover's belly, not via navigation camera laser spectroscopy on surface dust."
+          },
+          {
+            "text": "It places solid rock chunks into open collection trays on top of the rover chassis without grinding them.",
+            "correct": false,
+            "explanation": "The rock must be pulverized into powder by the drill and transferred through internal channels into instruments in the rover's belly."
+          }
+        ]
+      },
+      {
+        "question": "What milestone did NASA highlight in a November 2026 image compilation from Curiosity's surface operations?",
+        "choices": [
+          {
+            "text": "A collage showcasing 49 distinct drill holes created in Martian rocks during the mission.",
+            "correct": true,
+            "explanation": "On November 16, 2026, NASA released an image collage highlighting 49 separate drill holes created by Curiosity across its extended journey in Gale Crater.",
+            "source": {
+              "label": "NASA\u2019s Curiosity Mars Rover Collects Samples",
+              "url": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/"
+            }
+          },
+          {
+            "text": "A record of 5,061 drill holes completed across the floor of Gale Crater.",
+            "correct": false,
+            "explanation": "The number 5,061 represents the Martian day (sol 5,061 on October 31, 2026), whereas the total number of drill holes featured in the collage was 49."
+          },
+          {
+            "text": "A catalog of 49 atmospheric gas samples gathered during post-sunset twilight observations.",
+            "correct": false,
+            "explanation": "The 49 items are drill holes created in surface bedrock for sample analysis, not atmospheric gas samples."
+          },
+          {
+            "text": "A series of 49 intact core samples returned safely to Earth for laboratory testing.",
+            "correct": false,
+            "explanation": "Curiosity analyzes pulverized rock powder using internal instruments inside its belly on Mars; it does not collect intact core samples or return samples to Earth."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-21-09.html"
+  },
+  {
     "title": "Pushing Cosmic Frontiers: From Voyager\u2019s One Light-Day Milestone to Accelerated Pulsar Discovery",
     "publishedAt": "2026-11-20",
     "description": "NASA's Voyager 1 has reached a historic distance of one light-day from Earth, while open data from the Fermi space mission has enabled scientists to discover elusive pulsars roughly a million times faster than prior techniques.",
