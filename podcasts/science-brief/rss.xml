@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Sat, 21 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Dual Exploration of Gale Crater: Curiosity&#x27;s Atmospheric and Geological Discoveries</title>
+      <description><![CDATA[NASA's Curiosity Mars rover continues its exploration of Gale Crater by recording rare post-sunset twilight clouds with its navigation cameras and logging 49 surface rock drill samples analyzed by its internal belly instruments through sol 5,061.]]></description>
+      <content:encoded><![CDATA[<p>NASA&#x27;s Curiosity Mars rover continues its exploration of Gale Crater by recording rare post-sunset twilight clouds with its navigation cameras and logging 49 surface rock drill samples analyzed by its internal belly instruments through sol 5,061.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Dual%20Exploration%20of%20Gale%20Crater%3A%20Curiosity%27s%20Atmospheric%20and%20Geological%20Discoveries">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-23-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Dual%20Exploration%20of%20Gale%20Crater%3A%20Curiosity%27s%20Atmospheric%20and%20Geological%20Discoveries</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-11-23-09</guid>
+      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-11-23-09.mp3" length="11939637" type="audio/mpeg"/>
+      <itunes:title>Dual Exploration of Gale Crater: Curiosity&#x27;s Atmospheric and Geological Discoveries</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>20:08</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-11-23-09-cover.png"/>
+    </item>
 
     <item>
       <title>Atmospheric Phenomena and Surface Drilling: NASA&#x27;s Curiosity in Gale Crater</title>
