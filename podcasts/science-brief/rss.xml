@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Advanced Space Propulsion: Photonic Sails and Nuclear Electric Power</title>
+      <description><![CDATA[This episode examines novel space propulsion technologies, comparing ultrathin photon-driven rainbow sails with NASA's SR-1 Freedom nuclear electric propulsion architecture for deep space missions.]]></description>
+      <content:encoded><![CDATA[<p>This episode examines novel space propulsion technologies, comparing ultrathin photon-driven rainbow sails with NASA&#x27;s SR-1 Freedom nuclear electric propulsion architecture for deep space missions.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Advanced%20Space%20Propulsion%3A%20Photonic%20Sails%20and%20Nuclear%20Electric%20Power">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-25-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Advanced%20Space%20Propulsion%3A%20Photonic%20Sails%20and%20Nuclear%20Electric%20Power</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-11-25-09</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-11-25-09.mp3" length="11501541" type="audio/mpeg"/>
+      <itunes:title>Advanced Space Propulsion: Photonic Sails and Nuclear Electric Power</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>19:22</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-11-25-09-cover.png"/>
+    </item>
 
     <item>
       <title>Dual Exploration of Gale Crater: Curiosity&#x27;s Atmospheric and Geological Discoveries</title>

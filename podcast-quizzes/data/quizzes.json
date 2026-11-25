@@ -1,5 +1,106 @@
 [
   {
+    "title": "Advanced Space Propulsion: Photonic Sails and Nuclear Electric Power",
+    "publishedAt": "2026-11-25",
+    "description": "This episode examines novel space propulsion technologies, comparing ultrathin photon-driven rainbow sails with NASA's SR-1 Freedom nuclear electric propulsion architecture for deep space missions.",
+    "tags": [
+      "Space Propulsion",
+      "Solar Sails",
+      "Nuclear Propulsion",
+      "NASA"
+    ],
+    "questions": [
+      {
+        "question": "How do ultrathin rainbow sails generate thrust in space, and what secondary application is proposed for the technology?",
+        "choices": [
+          {
+            "text": "They harness photon momentum from reflecting sunlight and could secondary serve to shade the Earth.",
+            "correct": true,
+            "explanation": "Photons carry momentum that transfers to ultrathin sails upon reflection to produce thrust, and researchers are studying how these sails could also shade the Earth to alter incoming radiation.",
+            "source": {
+              "label": "Ultrathin 'rainbow' sails could power spacecraft and shade the Earth",
+              "url": "https://phys.org/news/2026-11-ultrathin-rainbow-power-spacecraft-earth.html"
+            }
+          },
+          {
+            "text": "They burn embedded chemical propellants and absorb thermal radiation emitted by Earth.",
+            "correct": false,
+            "explanation": "Rainbow sails are propellant-free structures powered by photon reflection, not embedded chemical reactions."
+          },
+          {
+            "text": "They capture solar wind ions to power electric thrusters while projecting magnetic shields around Earth.",
+            "correct": false,
+            "explanation": "The propulsion mechanism relies on photon momentum from light rather than solar wind ions, and the proposed secondary application is space-based light shading, not magnetic shielding."
+          },
+          {
+            "text": "They convert solar light into electricity for ion thrusters while relaying power to planetary ground stations.",
+            "correct": false,
+            "explanation": "Solar sails generate propulsion directly through sunlight reflecting off the sail membrane, requiring no power conversion or heavy engine systems."
+          }
+        ]
+      },
+      {
+        "question": "Where was the mission architecture for NASA's SR-1 Freedom locked in, and which government department partnered on the effort?",
+        "choices": [
+          {
+            "text": "At NASA's Kennedy Space Center in partnership with the Department of Defense.",
+            "correct": false,
+            "explanation": "The architectural review occurred at NASA's Glenn Research Center and involved the Department of Energy."
+          },
+          {
+            "text": "At NASA's Glenn Research Center in partnership with the U.S. Department of Energy.",
+            "correct": true,
+            "explanation": "Experts from NASA, industry partners, and the U.S. Department of Energy convened at NASA's Glenn Research Center to formally lock in the spacecraft's architecture.",
+            "source": {
+              "label": "Teams Lock in Mission Architecture for NASA\u2019s SR-1 Freedom",
+              "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+            }
+          },
+          {
+            "text": "At NASA's Jet Propulsion Laboratory in partnership with the National Science Foundation.",
+            "correct": false,
+            "explanation": "The review meeting took place at Glenn Research Center, collaborating with the Department of Energy due to the mission's nuclear technology."
+          },
+          {
+            "text": "At NASA's Johnson Space Center in partnership with the Federal Aviation Administration.",
+            "correct": false,
+            "explanation": "The architecture baseline was locked in at NASA's Glenn Research Center alongside the U.S. Department of Energy."
+          }
+        ]
+      },
+      {
+        "question": "What launch year target and primary technology demonstration have been established for NASA's SR-1 Freedom mission?",
+        "choices": [
+          {
+            "text": "Targeted for 2026 to demonstrate solar thermal propulsion around Mars.",
+            "correct": false,
+            "explanation": "SR-1 Freedom is targeted for a 2028 launch and focuses on nuclear electric propulsion rather than solar thermal systems."
+          },
+          {
+            "text": "Targeted for 2030 to demonstrate fusion pulse propulsion for interstellar travel.",
+            "correct": false,
+            "explanation": "The target launch date is 2028 to test nuclear electric propulsion in deep space."
+          },
+          {
+            "text": "Targeted for 2028 to demonstrate nuclear electric propulsion in deep space.",
+            "correct": true,
+            "explanation": "NASA's SR-1 Freedom is targeted for launch in 2028 to test nuclear electric propulsion systems in deep space for the first time.",
+            "source": {
+              "label": "Teams Lock in Mission Architecture for NASA\u2019s SR-1 Freedom",
+              "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+            }
+          },
+          {
+            "text": "Targeted for 2032 to demonstrate chemical-electric hybrid engines in lunar orbit.",
+            "correct": false,
+            "explanation": "SR-1 Freedom has a 2028 launch target aimed at demonstrating deep-space nuclear electric propulsion."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-25-09.html"
+  },
+  {
     "title": "Dual Exploration of Gale Crater: Curiosity's Atmospheric and Geological Discoveries",
     "publishedAt": "2026-11-23",
     "description": "NASA's Curiosity Mars rover continues its exploration of Gale Crater by recording rare post-sunset twilight clouds with its navigation cameras and logging 49 surface rock drill samples analyzed by its internal belly instruments through sol 5,061.",
