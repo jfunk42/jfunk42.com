@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Modeling Interstellar Chemistry and Mapping Cosmic Evolution</title>
+      <description><![CDATA[Astrophysicists are linking mathematical models of ice-covered dust grain chemistry with space telescope observations of ancient low-metallicity galaxies and dense galactic star fields to reconstruct the universe's chemical and stellar history.]]></description>
+      <content:encoded><![CDATA[<p>Astrophysicists are linking mathematical models of ice-covered dust grain chemistry with space telescope observations of ancient low-metallicity galaxies and dense galactic star fields to reconstruct the universe&#x27;s chemical and stellar history.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Modeling%20Interstellar%20Chemistry%20and%20Mapping%20Cosmic%20Evolution">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-27-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Modeling%20Interstellar%20Chemistry%20and%20Mapping%20Cosmic%20Evolution</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-11-27-09</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-11-27-09.mp3" length="12745053" type="audio/mpeg"/>
+      <itunes:title>Modeling Interstellar Chemistry and Mapping Cosmic Evolution</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>21:37</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-11-27-09-cover.png"/>
+    </item>
 
     <item>
       <title>Advanced Space Propulsion: Photonic Sails and Nuclear Electric Power</title>

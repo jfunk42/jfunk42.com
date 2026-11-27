@@ -1,5 +1,105 @@
 [
   {
+    "title": "Modeling Interstellar Chemistry and Mapping Cosmic Evolution",
+    "publishedAt": "2026-11-27",
+    "description": "Astrophysicists are linking mathematical models of ice-covered dust grain chemistry with space telescope observations of ancient low-metallicity galaxies and dense galactic star fields to reconstruct the universe's chemical and stellar history.",
+    "tags": [
+      "Astrochemistry",
+      "Galactic Evolution",
+      "Space Telescopes"
+    ],
+    "questions": [
+      {
+        "question": "What mathematical framework does the DESTINY model introduce to astrochemistry to simulate surface reactions on icy dust grains?",
+        "choices": [
+          {
+            "text": "A deterministic approach based on Markov chains with absorbing states",
+            "correct": true,
+            "explanation": "The DESTINY model created by researchers at the University of Li\u00e8ge applies a deterministic framework using Markov chains with absorbing states to account for diffusion on uneven, ice-covered grains.",
+            "source": {
+              "label": "DESTINY model tracks molecular chemistry on uneven, ice-covered grains in interstellar space",
+              "url": "https://phys.org/news/2026-11-destiny-tracks-molecular-chemistry-uneven.html"
+            }
+          },
+          {
+            "text": "A kinetic Monte Carlo algorithm assuming perfectly smooth spherical dust surfaces",
+            "correct": false,
+            "explanation": "DESTINY was specifically developed to move beyond smooth spherical surface assumptions by modeling uneven grain topography using Markov chains."
+          },
+          {
+            "text": "Stochastic quantum electrodynamics based on fluctuating UV radiation fields",
+            "correct": false,
+            "explanation": "DESTINY is a deterministic surface chemistry model based on Markov chains, not a stochastic model focused on quantum electrodynamics or UV field dynamics."
+          },
+          {
+            "text": "Empirical fluid dynamics equations for gas-phase cloud collisions",
+            "correct": false,
+            "explanation": "DESTINY focuses on molecular surface chemistry on solid-state, ice-covered dust grains rather than gas-phase fluid dynamics."
+          }
+        ]
+      },
+      {
+        "question": "Which of the following is a key observation regarding the ancient galaxy LAP2 discovered by the James Webb Space Telescope?",
+        "choices": [
+          {
+            "text": "Its oxygen abundance is several times greater than that of the Sun despite its early cosmic age",
+            "correct": false,
+            "explanation": "LAP2 is an ultra-low-metallicity galaxy with an oxygen abundance that is only a small fraction of the Sun's oxygen abundance."
+          },
+          {
+            "text": "It is viewed as it existed 12.2 billion years ago and has a total stellar mass comparable to a single massive star cluster",
+            "correct": true,
+            "explanation": "JWST observed LAP2 at a light-travel time of 12.2 billion years ago, revealing a tiny system with a stellar mass comparable to a single massive star cluster.",
+            "source": {
+              "label": "JWST studies a tiny, metal-poor galaxy with just a fraction of the sun's oxygen abundance",
+              "url": "https://phys.org/news/2026-11-jwst-tiny-metal-poor-galaxy.html"
+            }
+          },
+          {
+            "text": "The findings were fully verified through peer review in Astronomy & Astrophysics prior to release",
+            "correct": false,
+            "explanation": "The LAP2 research paper was posted to the arXiv preprint server on November 3 and had not yet completed peer review."
+          },
+          {
+            "text": "It is a massive elliptical galaxy surrounded by dense dust mantles that block optical spectra",
+            "correct": false,
+            "explanation": "LAP2 is a tiny, metal-poor primitive galaxy with virtually no heavy elements or dust, not a massive elliptical galaxy."
+          }
+        ]
+      },
+      {
+        "question": "What is the primary objective of Hubble's high-resolution survey of a crowded 'ocean of stars' in the Milky Way?",
+        "choices": [
+          {
+            "text": "To lay preparatory baseline data and calibration models for the upcoming Nancy Grace Roman Space Telescope",
+            "correct": true,
+            "explanation": "Hubble surveyed a crowded stellar region to construct photometric baselines that will help characterize stars and search for exoplanets using the Nancy Grace Roman Space Telescope.",
+            "source": {
+              "label": "NASA\u2019s Hubble Views Ocean of Stars in Groundwork for Roman",
+              "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/"
+            }
+          },
+          {
+            "text": "To physically clean and recalibrate the wide-field optical detectors on Roman prior to launch",
+            "correct": false,
+            "explanation": "Hubble's survey provides observational reference data for Roman's calibration, not physical maintenance on hardware."
+          },
+          {
+            "text": "To remove all background noise and dust extinction permanently from wide-field telescope images",
+            "correct": false,
+            "explanation": "A baseline survey helps model background light contribution and stellar crowding, but it cannot physically eliminate non-uniform dust extinction or blending."
+          },
+          {
+            "text": "To study primitive extragalactic hydrogen clouds formed less than two billion years after the Big Bang",
+            "correct": false,
+            "explanation": "This specific Hubble survey targeted a dense, crowded region within our own Milky Way galaxy, not distant extragalactic gas clouds."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-27-09.html"
+  },
+  {
     "title": "Advanced Space Propulsion: Photonic Sails and Nuclear Electric Power",
     "publishedAt": "2026-11-25",
     "description": "This episode examines novel space propulsion technologies, comparing ultrathin photon-driven rainbow sails with NASA's SR-1 Freedom nuclear electric propulsion architecture for deep space missions.",
