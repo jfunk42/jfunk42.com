@@ -1,5 +1,106 @@
 [
   {
+    "title": "Cultivating Food for Deep Space: NASA's Next-Generation Space Crop Research",
+    "publishedAt": "2026-11-28",
+    "description": "NASA is expanding space crop research by testing new production systems on the International Space Station and identifying candidate crops like strawberries to sustain astronauts on future missions to the Moon and Mars.",
+    "tags": [
+      "space agriculture",
+      "NASA research",
+      "International Space Station",
+      "deep space nutrition"
+    ],
+    "questions": [
+      {
+        "question": "Which cargo resupply mission is delivering NASA's new space crop production system to the International Space Station?",
+        "choices": [
+          {
+            "text": "Northrop Grumman's 25th Commercial Resupply Services mission (NG-25)",
+            "correct": true,
+            "explanation": "NASA's Biological and Physical Sciences Division is launching a modernized space crop production system to the International Space Station aboard the NG-25 commercial resupply mission.",
+            "source": {
+              "label": "NASA\u2019s NG-25 Mission to Launch Pioneering Space Crops Research",
+              "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
+            }
+          },
+          {
+            "text": "The Artemis II lunar orbital crew mission",
+            "correct": false,
+            "explanation": "Artemis II is a crewed lunar flyby mission around the Moon, not the commercial cargo resupply mission delivering hardware to the ISS."
+          },
+          {
+            "text": "SpaceX Commercial Crew Mission 10 (Crew-10)",
+            "correct": false,
+            "explanation": "Crew-10 is a astronaut transport mission, whereas the space crop production system is launching on Northrop Grumman's NG-25 cargo flight."
+          },
+          {
+            "text": "The Mars Sample Return mission",
+            "correct": false,
+            "explanation": "Mars Sample Return is a robotic planetary exploration architecture, not an ISS cargo delivery flight carrying space crop research systems."
+          }
+        ]
+      },
+      {
+        "question": "Why are strawberries highlighted as a top candidate crop for deep space astronaut menus?",
+        "choices": [
+          {
+            "text": "They grow without requiring light energy or water management systems.",
+            "correct": false,
+            "explanation": "Strawberries require tailored LED lighting spectra, nutrient delivery, and active environmental controls to grow in space environments."
+          },
+          {
+            "text": "They provide rich antioxidants, vitamins, and sensory variety to fight menu fatigue during long space missions.",
+            "correct": true,
+            "explanation": "Strawberries offer concentrated vitamins and natural antioxidants while providing sensory variety that helps counter menu fatigue during long-duration space exploration.",
+            "source": {
+              "label": "NASA Eyes Crop Candidates for Future Menus",
+              "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/"
+            }
+          },
+          {
+            "text": "They are designed to fully replace all baseline caloric rations on day one of a Mars transit.",
+            "correct": false,
+            "explanation": "Strawberries and other fresh crops are intended as targeted nutritional and psychological supplements to complement pre-packaged meals, not to serve as the sole source of crew calories."
+          },
+          {
+            "text": "They have a simpler growth cycle and lower biomass overhead than microgreens.",
+            "correct": false,
+            "explanation": "Strawberries are complex fruiting perennials that require flowering and fruit set, making them logistically and biologically more complex than basic leafy microgreens."
+          }
+        ]
+      },
+      {
+        "question": "What added biological complexity do fruiting crops like strawberries introduce compared to leafy greens in microgravity agriculture?",
+        "choices": [
+          {
+            "text": "They fail to produce essential secondary plant metabolites under spaceflight conditions.",
+            "correct": false,
+            "explanation": "Strawberries naturally produce beneficial secondary metabolites, such as antioxidants, which make them attractive candidate crops."
+          },
+          {
+            "text": "Their entire physical structure can be harvested all at once immediately after germination.",
+            "correct": false,
+            "explanation": "Harvesting the entire crop structure after short growth cycles applies to leafy greens; fruiting perennials require longer development to produce fruit."
+          },
+          {
+            "text": "They require flowering, pollination, fruit set, and specific environmental regimes to yield edible produce.",
+            "correct": true,
+            "explanation": "Unlike simple leafy greens, fruiting perennials like strawberries demand precise flowering management, pollination mechanisms, and lighting/nutrient regimes before edible fruit can develop.",
+            "source": {
+              "label": "NASA Eyes Crop Candidates for Future Menus",
+              "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/"
+            }
+          },
+          {
+            "text": "They eliminate fluid dynamics issues and prevent water hypoxia in microgravity root zones.",
+            "correct": false,
+            "explanation": "Microgravity fluid dynamics still cause surface tension pooling and root hypoxia risks, regardless of whether leafy greens or fruiting crops are grown."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-28-09.html"
+  },
+  {
     "title": "Modeling Interstellar Chemistry and Mapping Cosmic Evolution",
     "publishedAt": "2026-11-27",
     "description": "Astrophysicists are linking mathematical models of ice-covered dust grain chemistry with space telescope observations of ancient low-metallicity galaxies and dense galactic star fields to reconstruct the universe's chemical and stellar history.",

@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Cultivating Food for Deep Space: NASA&#x27;s Next-Generation Space Crop Research</title>
+      <description><![CDATA[NASA is expanding space crop research by testing new production systems on the International Space Station and identifying candidate crops like strawberries to sustain astronauts on future missions to the Moon and Mars.]]></description>
+      <content:encoded><![CDATA[<p>NASA is expanding space crop research by testing new production systems on the International Space Station and identifying candidate crops like strawberries to sustain astronauts on future missions to the Moon and Mars.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Cultivating%20Food%20for%20Deep%20Space%3A%20NASA%27s%20Next-Generation%20Space%20Crop%20Research">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-28-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Cultivating%20Food%20for%20Deep%20Space%3A%20NASA%27s%20Next-Generation%20Space%20Crop%20Research</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-11-28-09</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-11-28-09.mp3" length="12570381" type="audio/mpeg"/>
+      <itunes:title>Cultivating Food for Deep Space: NASA&#x27;s Next-Generation Space Crop Research</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>21:02</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-11-28-09-cover.png"/>
+    </item>
 
     <item>
       <title>Modeling Interstellar Chemistry and Mapping Cosmic Evolution</title>
