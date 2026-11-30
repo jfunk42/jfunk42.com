@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Orbital Agriculture and Cargo: NASA&#x27;s NG-25 Mission to the Space Station</title>
+      <description><![CDATA[NASA's Northrop Grumman CRS-25 mission launched the Cygnus XL spacecraft carrying approximately 11,000 pounds of cargo to the International Space Station, featuring pioneering space crop production research from the Biological and Physical Sciences Division.]]></description>
+      <content:encoded><![CDATA[<p>NASA&#x27;s Northrop Grumman CRS-25 mission launched the Cygnus XL spacecraft carrying approximately 11,000 pounds of cargo to the International Space Station, featuring pioneering space crop production research from the Biological and Physical Sciences Division.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Orbital%20Agriculture%20and%20Cargo%3A%20NASA%27s%20NG-25%20Mission%20to%20the%20Space%20Station">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-30-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Orbital%20Agriculture%20and%20Cargo%3A%20NASA%27s%20NG-25%20Mission%20to%20the%20Space%20Station</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-11-30-09</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-11-30-09.mp3" length="12038709" type="audio/mpeg"/>
+      <itunes:title>Orbital Agriculture and Cargo: NASA&#x27;s NG-25 Mission to the Space Station</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>20:11</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-11-30-09-cover.png"/>
+    </item>
 
     <item>
       <title>Cultivating Food for Deep Space: NASA&#x27;s Next-Generation Space Crop Research</title>

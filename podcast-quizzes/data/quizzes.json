@@ -1,5 +1,106 @@
 [
   {
+    "title": "Orbital Agriculture and Cargo: NASA's NG-25 Mission to the Space Station",
+    "publishedAt": "2026-11-30",
+    "description": "NASA's Northrop Grumman CRS-25 mission launched the Cygnus XL spacecraft carrying approximately 11,000 pounds of cargo to the International Space Station, featuring pioneering space crop production research from the Biological and Physical Sciences Division.",
+    "tags": [
+      "NASA",
+      "CRS-25",
+      "Cygnus XL",
+      "Space Crops"
+    ],
+    "questions": [
+      {
+        "question": "What was the approximate total cargo weight delivered by the Cygnus XL spacecraft during the Northrop Grumman CRS-25 mission?",
+        "choices": [
+          {
+            "text": "11,000 pounds",
+            "correct": true,
+            "explanation": "The transcript states that the Cygnus XL spacecraft lifted off carrying approximately 11,000 pounds (roughly five and a half tons) of cargo.",
+            "source": {
+              "label": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+              "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+            }
+          },
+          {
+            "text": "25,000 pounds",
+            "correct": false,
+            "explanation": "25,000 pounds is incorrect; 25 refers to the Commercial Resupply Services mission number (CRS-25), while the payload mass was approximately 11,000 pounds."
+          },
+          {
+            "text": "5,000 pounds",
+            "correct": false,
+            "explanation": "5,000 pounds is incorrect; the total payload mass carried into orbit was approximately 11,000 pounds."
+          },
+          {
+            "text": "50,000 pounds",
+            "correct": false,
+            "explanation": "50,000 pounds far exceeds the total cargo capacity and actual payload weight of approximately 11,000 pounds specified for the mission."
+          }
+        ]
+      },
+      {
+        "question": "Which division of NASA provided the pioneering space crop production research hardware carried on the NG-25 mission?",
+        "choices": [
+          {
+            "text": "Biological and Physical Sciences Division",
+            "correct": true,
+            "explanation": "The transcript highlights that the first-of-its-kind space crop production system and biological research payloads originated from NASA's Biological and Physical Sciences Division.",
+            "source": {
+              "label": "NASA\u2019s NG-25 Mission to Launch Pioneering Space Crops Research",
+              "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
+            }
+          },
+          {
+            "text": "Astrophysics Division",
+            "correct": false,
+            "explanation": "The Astrophysics Division studies deep space astronomical phenomena, whereas the space crop payload was developed by the Biological and Physical Sciences Division."
+          },
+          {
+            "text": "Planetary Science Division",
+            "correct": false,
+            "explanation": "The Planetary Science Division focuses on robotic exploration of planets and solar system bodies, not the space crop production hardware on NG-25."
+          },
+          {
+            "text": "Earth Science Division",
+            "correct": false,
+            "explanation": "Although crop insights may ultimately benefit terrestrial farming, the biological experimental hardware on NG-25 was supplied by the Biological and Physical Sciences Division."
+          }
+        ]
+      },
+      {
+        "question": "At what specific time and day did the Northrop Grumman CRS-25 Cygnus XL spacecraft launch?",
+        "choices": [
+          {
+            "text": "Sunday at 10:47 a.m. EST",
+            "correct": true,
+            "explanation": "The transcript specifically notes that the Cygnus XL spacecraft successfully lifted off on Sunday at exactly 10:47 a.m. Eastern Standard Time.",
+            "source": {
+              "label": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+              "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+            }
+          },
+          {
+            "text": "Saturday at 10:47 p.m. EST",
+            "correct": false,
+            "explanation": "Saturday at 10:47 p.m. EST is incorrect; the launch occurred on Sunday morning at 10:47 a.m. EST."
+          },
+          {
+            "text": "Sunday at 10:47 p.m. EST",
+            "correct": false,
+            "explanation": "Sunday at 10:47 p.m. EST is incorrect because the launch took place in the morning (a.m.), not the evening."
+          },
+          {
+            "text": "Monday at 8:00 a.m. EST",
+            "correct": false,
+            "explanation": "Monday at 8:00 a.m. EST is incorrect; the official launch time cited in the transcript is Sunday at 10:47 a.m. EST."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-11-30-09.html"
+  },
+  {
     "title": "Cultivating Food for Deep Space: NASA's Next-Generation Space Crop Research",
     "publishedAt": "2026-11-28",
     "description": "NASA is expanding space crop research by testing new production systems on the International Space Station and identifying candidate crops like strawberries to sustain astronauts on future missions to the Moon and Mars.",
