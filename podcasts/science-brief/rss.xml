@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Earth Observatory Insights: Satellite Views of Snowfall, Nor&#x27;easters, and Alpenglow</title>
+      <description><![CDATA[This episode explores how orbital satellite observations capture dynamic Earth processes, ranging from early-season snowfall over autumn foliage in Japan to sediment-churned waters from a November 2026 Nor'easter and Himalayan alpenglow.]]></description>
+      <content:encoded><![CDATA[<p>This episode explores how orbital satellite observations capture dynamic Earth processes, ranging from early-season snowfall over autumn foliage in Japan to sediment-churned waters from a November 2026 Nor&#x27;easter and Himalayan alpenglow.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Earth%20Observatory%20Insights%3A%20Satellite%20Views%20of%20Snowfall%2C%20Nor%27easters%2C%20and%20Alpenglow">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-02-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Earth%20Observatory%20Insights%3A%20Satellite%20Views%20of%20Snowfall%2C%20Nor%27easters%2C%20and%20Alpenglow</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-12-02-09</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-12-02-09.mp3" length="12977373" type="audio/mpeg"/>
+      <itunes:title>Earth Observatory Insights: Satellite Views of Snowfall, Nor&#x27;easters, and Alpenglow</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>21:50</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-12-02-09-cover.png"/>
+    </item>
 
     <item>
       <title>Orbital Agriculture and Cargo: NASA&#x27;s NG-25 Mission to the Space Station</title>

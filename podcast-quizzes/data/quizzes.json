@@ -1,5 +1,106 @@
 [
   {
+    "title": "Earth Observatory Insights: Satellite Views of Snowfall, Nor'easters, and Alpenglow",
+    "publishedAt": "2026-12-02",
+    "description": "This episode explores how orbital satellite observations capture dynamic Earth processes, ranging from early-season snowfall over autumn foliage in Japan to sediment-churned waters from a November 2026 Nor'easter and Himalayan alpenglow.",
+    "tags": [
+      "Remote Sensing",
+      "Earth Science",
+      "Satellite Imagery",
+      "NASA Earth Observatory"
+    ],
+    "questions": [
+      {
+        "question": "What limitation of optical satellite imagery is highlighted when observing early-season snowfall over Japanese autumn foliage?",
+        "choices": [
+          {
+            "text": "Optical sensors are unable to distinguish between high-albedo snow cover and lower-albedo autumn foliage on mountain slopes.",
+            "correct": false,
+            "explanation": "Optical sensors easily distinguish between high-albedo snow and lower-albedo foliage due to the strong visual contrast."
+          },
+          {
+            "text": "The imagery records high surface albedo at a single point in time, which does not reveal snow depth, density, or whether the ground is cold enough for the snow to persist.",
+            "correct": true,
+            "explanation": "Optical satellite sensors measure top-down surface reflectance (albedo) at one instant, which cannot confirm snow depth, snow water equivalent, or ground temperature.",
+            "source": {
+              "label": "Shades of Autumn and Winter in Japan",
+              "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
+            }
+          },
+          {
+            "text": "Satellite sensors can only capture mountain snowpack if all tree canopy leaves have already fallen.",
+            "correct": false,
+            "explanation": "The satellite image successfully captured early snowfall on mountain peaks while lower slopes were still covered in active autumn foliage."
+          },
+          {
+            "text": "Orbital instruments rely on thermal subsurface depth probes rather than top-down surface reflectance to detect snow.",
+            "correct": false,
+            "explanation": "Optical satellite sensors measure top-down surface reflectance rather than using subsurface depth probes."
+          }
+        ]
+      },
+      {
+        "question": "According to the podcast discussion, what caused the extensive water discoloration observed off the coast of North Carolina and the Mid-Atlantic in November 2026?",
+        "choices": [
+          {
+            "text": "A sudden drop in ocean temperature caused massive localized coral bleaching across the Mid-Atlantic coast.",
+            "correct": false,
+            "explanation": "The discoloration was caused by storm waves and ocean currents resuspending sediment and carrying runoff into coastal waters after a Nor'easter, not coral bleaching."
+          },
+          {
+            "text": "Satellite sensors mistakenly recorded high-altitude atmospheric cloud cover as coastal water discoloration.",
+            "correct": false,
+            "explanation": "The sensors detected genuine surface water discoloration resulting from sediment resuspension and terrestrial runoff."
+          },
+          {
+            "text": "A potent Nor'easter storm exerted intense wave energy and shear stress on the seabed, resuspending benthic sediment and carrying runoff into ocean waters.",
+            "correct": true,
+            "explanation": "The high winds and wave energy of the November 2026 Nor'easter exerted shear stress on the seabed, lifting benthic sediment into the photic zone and driving runoff off the coast.",
+            "source": {
+              "label": "Nor\u2019easter Churns Atlantic Waters",
+              "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"
+            }
+          },
+          {
+            "text": "High-altitude Himalayan alpenglow reflected light across the Atlantic surface, giving the water a discolored appearance.",
+            "correct": false,
+            "explanation": "Alpenglow is a high-altitude mountain optical phenomenon, not the cause of coastal sediment discoloration in the Mid-Atlantic."
+          }
+        ]
+      },
+      {
+        "question": "What physical atmospheric and geometric processes create the golden illumination of Himalayan mountain peaks during alpenglow while lower valleys remain in shadow?",
+        "choices": [
+          {
+            "text": "Short blue light wavelengths penetrate shadowed valleys while long red light wavelengths reflect exclusively off liquid water.",
+            "correct": false,
+            "explanation": "Valley shadows result from topographic blocking of low-angle sunlight, while longer red/yellow wavelengths reach high peaks after shorter blue wavelengths scatter away in the atmosphere."
+          },
+          {
+            "text": "At low solar angles, shorter blue wavelengths scatter through Earth's longer atmospheric path, allowing longer red and yellow wavelengths to illuminate high summits while high ridges cast valleys into shadow.",
+            "correct": true,
+            "explanation": "Because low-angle sunlight travels through a longer path of Earth's atmosphere, shorter blue light scatters away, leaving longer red, orange, and yellow wavelengths to bathe high peaks while surrounding topography blocks direct light from deep valleys.",
+            "source": {
+              "label": "Alpenglow Bathes Himalayas in Gold",
+              "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+            }
+          },
+          {
+            "text": "High snow albedo absorbs all incoming solar radiation, projecting luminescent yellow rays back out into space.",
+            "correct": false,
+            "explanation": "Alpenglow is caused by Rayleigh scattering of incident solar radiation passing through the atmosphere at low angles, not luminescent emission from snow."
+          },
+          {
+            "text": "Geothermal heat radiating from mountain summits generates visible light emissions during early morning and late evening hours.",
+            "correct": false,
+            "explanation": "Alpenglow is driven by solar illumination dynamics and atmospheric scattering, not geothermal heat emissions from high peaks."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-02-09.html"
+  },
+  {
     "title": "Orbital Agriculture and Cargo: NASA's NG-25 Mission to the Space Station",
     "publishedAt": "2026-11-30",
     "description": "NASA's Northrop Grumman CRS-25 mission launched the Cygnus XL spacecraft carrying approximately 11,000 pounds of cargo to the International Space Station, featuring pioneering space crop production research from the Biological and Physical Sciences Division.",
