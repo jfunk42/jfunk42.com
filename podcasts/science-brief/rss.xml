@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Rethinking Physics: Overturning Decades of Assumptions on Chemical Sensors and Superconductivity</title>
+      <description><![CDATA[Theoretical studies published in Physical Review Letters demonstrate that random thermal fluctuations can raise the critical temperature of superconductors and that 50-year-old foundational calculations for chemical concentration sensors contain fundamental errors.]]></description>
+      <content:encoded><![CDATA[<p>Theoretical studies published in Physical Review Letters demonstrate that random thermal fluctuations can raise the critical temperature of superconductors and that 50-year-old foundational calculations for chemical concentration sensors contain fundamental errors.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Rethinking%20Physics%3A%20Overturning%20Decades%20of%20Assumptions%20on%20Chemical%20Sensors%20and%20Superconductivity">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-04-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Rethinking%20Physics%3A%20Overturning%20Decades%20of%20Assumptions%20on%20Chemical%20Sensors%20and%20Superconductivity</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-12-04-09</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-12-04-09.mp3" length="16453533" type="audio/mpeg"/>
+      <itunes:title>Rethinking Physics: Overturning Decades of Assumptions on Chemical Sensors and Superconductivity</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>27:40</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-12-04-09-cover.png"/>
+    </item>
 
     <item>
       <title>Earth Observatory Insights: Satellite Views of Snowfall, Nor&#x27;easters, and Alpenglow</title>
