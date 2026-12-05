@@ -1,5 +1,106 @@
 [
   {
+    "title": "Building the Infrastructure for Sustained Lunar Exploration",
+    "publishedAt": "2026-12-05",
+    "description": "NASA and international partners are advancing hardware inspections, ground-based volunteer tracking, and surface architecture plans to establish a sustained human presence on the Moon.",
+    "tags": [
+      "Artemis",
+      "Lunar Exploration",
+      "Space Technology",
+      "Orion"
+    ],
+    "questions": [
+      {
+        "question": "What key outcome was demonstrated by NASA's analysis of the Artemis II volunteer tracking campaign?",
+        "choices": [
+          {
+            "text": "Independent organizations across the globe can successfully receive signals and track crewed spacecraft operating in deep space.",
+            "correct": true,
+            "explanation": "Data analysis confirmed that non-governmental and independent groups worldwide can reliably receive RF transmissions and track crewed vehicles beyond Earth orbit, creating a potential supplementary tracking layer.",
+            "source": {
+              "label": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+              "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+            }
+          },
+          {
+            "text": "Volunteer ground stations successfully replaced primary space communications networks for life-support telemetry during atmospheric re-entry.",
+            "correct": false,
+            "explanation": "Volunteer tracking provides secondary signal reception and orbit determination data, but it does not serve as an operational backup for mission-critical command and life-support telemetry."
+          },
+          {
+            "text": "Amateur ground networks demonstrated the capacity to actively transmit primary engine burn commands to Orion.",
+            "correct": false,
+            "explanation": "The campaign evaluated passive signal tracking and Doppler determination, not the authorization or transmission of primary flight software commands."
+          },
+          {
+            "text": "Participating ground stations were issued flight-certified hardware to eliminate cybersecurity and timing synchronization risks.",
+            "correct": false,
+            "explanation": "The transcript notes that volunteer networks operated with heterogeneous, non-standardized hardware and unverified cybersecurity protocols rather than standardized flight-certified equipment."
+          }
+        ]
+      },
+      {
+        "question": "Which specific hardware component did astronauts Randy Bresnick, Frank Rubio, Luca Parmitano, and Andre Douglas inspect on November 17, 2026?",
+        "choices": [
+          {
+            "text": "The main pressure vessel docking mechanism ring for the lunar lander.",
+            "correct": false,
+            "explanation": "The inspection on November 17, 2026, specifically focused on Orion capsule window hardware, not the lunar lander docking mechanism."
+          },
+          {
+            "text": "An Orion spacecraft window panel.",
+            "correct": true,
+            "explanation": "Astronauts Randy Bresnick, Frank Rubio, Luca Parmitano, and Andre Douglas performed a visual inspection of an Orion spacecraft window panel assembly to assess optical clarity and seal integrity prior to future missions.",
+            "source": {
+              "label": "Artemis III Crew Inspects Orion",
+              "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+            }
+          },
+          {
+            "text": "The primary thermal protection heat shield tiles for atmospheric re-entry.",
+            "correct": false,
+            "explanation": "The crew integration check was conducted on an Orion window panel assembly rather than heat shield thermal tiles."
+          },
+          {
+            "text": "A surface nuclear power reactor designed for surviving the fourteen-day lunar night.",
+            "correct": false,
+            "explanation": "Surface nuclear power generation was mentioned as a broader technological requirement for permanent surface bases, not the hardware inspected by the astronauts."
+          }
+        ]
+      },
+      {
+        "question": "Where are NASA leadership and Italian partners sharing updates regarding surface base architecture plans?",
+        "choices": [
+          {
+            "text": "At Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, December 8.",
+            "correct": true,
+            "explanation": "NASA Administrator Jared Isaacman and a high-level delegation are presenting major updates on moon base concepts and international collaboration during Italian Space Day on December 8.",
+            "source": {
+              "label": "NASA, Italy to Provide Update on Moon Base Plans",
+              "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+            }
+          },
+          {
+            "text": "At an international flight readiness review for Artemis II recovery operations in Rome.",
+            "correct": false,
+            "explanation": "The briefing takes place at Italian Space Day in Washington to discuss surface architecture and habitats, not splashdown recovery reviews."
+          },
+          {
+            "text": "During an annual commercial deep space telemetry symposium held in Houston.",
+            "correct": false,
+            "explanation": "The joint updates between NASA and Italy are scheduled for Italian Space Day, hosted by the Embassy of Italy."
+          },
+          {
+            "text": "At a joint summit focused exclusively on mitigating regolith degradation on solar arrays.",
+            "correct": false,
+            "explanation": "Regolith dust issues were highlighted as an engineering challenge for surface habitats, but the event itself is Italian Space Day covering overall moon base infrastructure plans."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-05-09.html"
+  },
+  {
     "title": "Rethinking Physics: Overturning Decades of Assumptions on Chemical Sensors and Superconductivity",
     "publishedAt": "2026-12-04",
     "description": "Theoretical studies published in Physical Review Letters demonstrate that random thermal fluctuations can raise the critical temperature of superconductors and that 50-year-old foundational calculations for chemical concentration sensors contain fundamental errors.",
