@@ -1,5 +1,106 @@
 [
   {
+    "title": "Unraveling Martian Geology Through Perseverance's Imaging Suite",
+    "publishedAt": "2026-12-09",
+    "description": "NASA's Perseverance Mars rover uses tools like WATSON and Mastcam-Z to study geological structures including impact breccias, micro-striped grains, and canyon slope layering.",
+    "tags": [
+      "Mars Exploration",
+      "Perseverance Rover",
+      "Planetary Geology",
+      "NASA"
+    ],
+    "questions": [
+      {
+        "question": "What unusual micro-scale feature did Perseverance observe at the Arathusa outcrop in the Lac de Charmes region using its Remote Micro-Imager?",
+        "choices": [
+          {
+            "text": "Tiny mineral grains displaying clear, distinct micro-striped patterns.",
+            "correct": true,
+            "explanation": "Perseverance focused its Remote Micro-Imager on exposed grains at the Arathusa outcrop, revealing distinct striped patterns on individual microscopic grains.",
+            "source": {
+              "label": "Perseverance Update: When Hearing Hoofbeats, Think\u2026 Zebras",
+              "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
+            }
+          },
+          {
+            "text": "Microscopic fossilized structures resembling Earth bacteria.",
+            "correct": false,
+            "explanation": "The imager revealed structural micro-striping on mineral grains, not fossilized biological organisms."
+          },
+          {
+            "text": "Droplets of pure liquid water trapped beneath surface dust.",
+            "correct": false,
+            "explanation": "Liquid water was not detected; the instrument imaged physical striping on solid mineral grains."
+          },
+          {
+            "text": "Hexagonal melt-glass crystals formed from shock metamorphism.",
+            "correct": false,
+            "explanation": "Melt-glass inclusions and shock metamorphism were discussed as indicators for impact breccia verification, not the micro-striped grains found at Arathusa."
+          }
+        ]
+      },
+      {
+        "question": "What feature at the lower left of the Singing Canyon panoramic mosaic provides a human-made scale reference for the surrounding Martian landscape?",
+        "choices": [
+          {
+            "text": "A discarded titanium sample tube placed near a light-toned rock layer.",
+            "correct": false,
+            "explanation": "The scale reference in the image is a set of rover tracks in the slope sand, not a titanium sample tube."
+          },
+          {
+            "text": "A pair of Perseverance's wheel tracks pressed into the dark lower slope.",
+            "correct": true,
+            "explanation": "Perseverance's wheel tracks pressed into the wind-sculpted sand at the lower left of the mosaic serve as a direct human-made scale bar for the vista.",
+            "source": {
+              "label": "NASA\u2019s Perseverance Views Layered Slopes of \u2018Singing Canyon\u2019",
+              "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
+            }
+          },
+          {
+            "text": "The shadow of the rover's mast cast over a boulder field.",
+            "correct": false,
+            "explanation": "The scale reference noted on the lower left slope is the pair of physical wheel tracks, not a shadow cast by the mast."
+          },
+          {
+            "text": "An exposed metal calibration target attached to the robotic arm turret.",
+            "correct": false,
+            "explanation": "The scale bar on the landscape is provided by the wheel tracks in the surface dust, not an instrument calibration target."
+          }
+        ]
+      },
+      {
+        "question": "How did Perseverance inspect the target rock named Mafotini on sol 1,999 to reveal its impact breccia texture?",
+        "choices": [
+          {
+            "text": "By stitching together an 88-image mosaic using Mastcam-Z from a high vantage point.",
+            "correct": false,
+            "explanation": "The 88-image Mastcam-Z mosaic was used to map the Idubi boulder field on sol 1764, not the target rock Mafotini on sol 1999."
+          },
+          {
+            "text": "By firing lasers at the rock from several meters away using the Remote Micro-Imager.",
+            "correct": false,
+            "explanation": "The Remote Micro-Imager was used on the Arathusa outcrop, whereas Mafotini was inspected up close by the robotic arm's WATSON camera."
+          },
+          {
+            "text": "By maneuvering the WATSON camera on its robotic arm just inches from the rock face.",
+            "correct": true,
+            "explanation": "Perseverance positioned the turret-mounted WATSON camera on its 7-foot robotic arm inches from Mafotini to capture crisp close-up imagery of its angular fragments.",
+            "source": {
+              "label": "Perseverance Captures Close-Up of \u2018Mafotini\u2019 Impact Breccia",
+              "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/"
+            }
+          },
+          {
+            "text": "By collecting deep core samples and conducting lab-based mass spectrometry inside the chassis.",
+            "correct": false,
+            "explanation": "Perseverance conducted optical close-up imaging with WATSON; definitive laboratory mass spectrometry must await sample return to Earth."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-09-09.html"
+  },
+  {
     "title": "Automated Intelligence in the Field and the Lab: Promises, Pitfalls, and the Human Limit",
     "publishedAt": "2026-12-07",
     "description": "This episode examines recent findings on artificial intelligence implementation across high-stakes fields, contrasting the transformative potential highlighted by Nobel laureates in medicine with empirical evidence showing that automated report generation in law enforcement fails to save time and introduces critical errors.",
