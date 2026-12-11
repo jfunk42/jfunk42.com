@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Sustainable Lunar Infrastructure: ISS Testing, International Partnerships, and Commercial Logistics for NASA&#x27;s Moon Base</title>
+      <description><![CDATA[NASA is advancing off-world infrastructure for long-term Moon base sustainability through International Space Station microgravity technology testing, an international agreement with Italy for a Multi-Purpose Habitation module, and commercial logistics support contracts.]]></description>
+      <content:encoded><![CDATA[<p>NASA is advancing off-world infrastructure for long-term Moon base sustainability through International Space Station microgravity technology testing, an international agreement with Italy for a Multi-Purpose Habitation module, and commercial logistics support contracts.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Sustainable%20Lunar%20Infrastructure%3A%20ISS%20Testing%2C%20International%20Partnerships%2C%20and%20Commercial%20Logistics%20for%20NASA%27s%20Moon%20Base">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-11-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Sustainable%20Lunar%20Infrastructure%3A%20ISS%20Testing%2C%20International%20Partnerships%2C%20and%20Commercial%20Logistics%20for%20NASA%27s%20Moon%20Base</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-12-11-09</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-12-11-09.mp3" length="14059125" type="audio/mpeg"/>
+      <itunes:title>Sustainable Lunar Infrastructure: ISS Testing, International Partnerships, and Commercial Logistics for NASA&#x27;s Moon Base</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>23:42</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-12-11-09-cover.png"/>
+    </item>
 
     <item>
       <title>Unraveling Martian Geology Through Perseverance&#x27;s Imaging Suite</title>

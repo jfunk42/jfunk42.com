@@ -1,5 +1,106 @@
 [
   {
+    "title": "Sustainable Lunar Infrastructure: ISS Testing, International Partnerships, and Commercial Logistics for NASA's Moon Base",
+    "publishedAt": "2026-12-11",
+    "description": "NASA is advancing off-world infrastructure for long-term Moon base sustainability through International Space Station microgravity technology testing, an international agreement with Italy for a Multi-Purpose Habitation module, and commercial logistics support contracts.",
+    "tags": [
+      "Space Exploration",
+      "Moon Base",
+      "NASA Infrastructure",
+      "ISS Research"
+    ],
+    "questions": [
+      {
+        "question": "What primary areas of technological testing is NASA conducting aboard the International Space Station to support future Moon and Mars infrastructure?",
+        "choices": [
+          {
+            "text": "Methods for building habitats, manufacturing materials in orbit, and repairing equipment directly on site",
+            "correct": true,
+            "explanation": "NASA utilizes the unique microgravity environment of the International Space Station to advance techniques for habitat construction, material fabrication, and equipment repair far from Earth.",
+            "source": {
+              "label": "NASA\u2019s Space Station Research Advances Future Moon, Mars Infrastructure",
+              "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+            }
+          },
+          {
+            "text": "Techniques for simulating full lunar gravity fluid dynamics and deep-space radiation shielding",
+            "correct": false,
+            "explanation": "The ISS provides a microgravity (continuous free-fall) environment rather than surface gravity and operates within Earth's protective magnetosphere, so it cannot fully simulate lunar gravity dynamics or unshielded deep-space radiation."
+          },
+          {
+            "text": "Testing high-thrust nuclear thermal propulsion systems during orbital insertion maneuvers",
+            "correct": false,
+            "explanation": "The ISS research highlights focused on material manufacturing, structural assembly, and tool repair techniques, not testing nuclear thermal rocket engines."
+          },
+          {
+            "text": "Agricultural cultivation protocols for growing crops directly in lunar regolith while in orbit",
+            "correct": false,
+            "explanation": "The discussed space station research focuses on manufacturing materials, building structures, and repairing equipment in microgravity, not regolith crop cultivation."
+          }
+        ]
+      },
+      {
+        "question": "What specific habitation hardware commitment was formalized through an agreement between NASA and the Italian Space Agency?",
+        "choices": [
+          {
+            "text": "An orbital resupply depot and automated propellant transfer node",
+            "correct": false,
+            "explanation": "The international agreement signed with Italy was specifically for surface habitation hardware, not an orbital resupply depot."
+          },
+          {
+            "text": "The Multi-Purpose Habitation module",
+            "correct": true,
+            "explanation": "NASA Administrator Jared Isaacman and Ambassador Mario Cospito signed a formal agreement for Italy to contribute the Multi-Purpose Habitation module to support NASA's Moon Base.",
+            "source": {
+              "label": "Replica Spacesuit at Embassy of Italy",
+              "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+            }
+          },
+          {
+            "text": "A commercial payload integration facility at Kennedy Space Center",
+            "correct": false,
+            "explanation": "The Italian Space Agency agreement pertains to pressurized living quarters for the lunar surface, not commercial launch integration facilities at Kennedy Space Center."
+          },
+          {
+            "text": "An autonomous surface logistics rover for unpressurized transportation",
+            "correct": false,
+            "explanation": "The agreement formalizes Italy's role in developing the Multi-Purpose Habitation module, which provides pressurized living quarters for crew surface missions."
+          }
+        ]
+      },
+      {
+        "question": "What is the primary role of a.i. solutions Inc. under the Moon Base Transportation Engineering Support (TENS) contract awarded by NASA?",
+        "choices": [
+          {
+            "text": "Serving as NASA's sole commercial launch operator for heavy-lift lunar surface landers",
+            "correct": false,
+            "explanation": "Under the TENS contract, a.i. solutions Inc. provides engineering and mission operations support to manage commercial transportation providers, rather than serving as the sole launch provider."
+          },
+          {
+            "text": "Manufacturing structural hulls and life-support components for lunar habitats",
+            "correct": false,
+            "explanation": "The TENS award is an engineering and operations support contract centered on transportation office management at Kennedy Space Center, not structural hull manufacturing."
+          },
+          {
+            "text": "Providing specialized engineering and mission operations support to the Moon Base Transportation Office",
+            "correct": true,
+            "explanation": "a.i. solutions Inc. was awarded the contract to assist the Moon Base Transportation Office at Kennedy Space Center in managing commercial providers delivering equipment, components, and supplies to the Moon Base.",
+            "source": {
+              "label": "NASA Awards Moon Base Transportation Engineering Support Contract",
+              "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+            }
+          },
+          {
+            "text": "Designing nuclear power reactors for lunar surface energy distribution",
+            "correct": false,
+            "explanation": "The TENS contract focuses on supporting the management of commercial transportation systems and payloads at Kennedy Space Center, not surface nuclear reactor design."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-11-09.html"
+  },
+  {
     "title": "Unraveling Martian Geology Through Perseverance's Imaging Suite",
     "publishedAt": "2026-12-09",
     "description": "NASA's Perseverance Mars rover uses tools like WATSON and Mastcam-Z to study geological structures including impact breccias, micro-striped grains, and canyon slope layering.",
