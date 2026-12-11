@@ -101,6 +101,107 @@
     "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-11-09.html"
   },
   {
+    "title": "Unveiling Near-Earth Asteroids: From Hera's Close-Ups to Rubin's Automated Discoveries",
+    "publishedAt": "2026-12-11",
+    "description": "This episode explores modern asteroid science by examining automated detection pipelines that uncovered 6,200 prospective objects in Vera C. Rubin Observatory data alongside optical imaging challenges illustrated by ESA's Hera mission.",
+    "tags": [
+      "Asteroids",
+      "Planetary Defense",
+      "Vera C. Rubin Observatory",
+      "Hera Mission"
+    ],
+    "questions": [
+      {
+        "question": "How many prospective new asteroids and comets were identified by automated search software processing one month of Vera C. Rubin Observatory data?",
+        "choices": [
+          {
+            "text": "6,200 prospective objects",
+            "correct": true,
+            "explanation": "Automated processing of millions of observations over a single month identified 6,200 prospective new asteroids and comets in the Rubin Observatory dataset.",
+            "source": {
+              "label": "Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data",
+              "url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html"
+            }
+          },
+          {
+            "text": "730 prospective objects",
+            "correct": false,
+            "explanation": "730 is the approximate diameter in meters of the primary asteroid Didymos, not the number of prospective objects detected in the survey data."
+          },
+          {
+            "text": "151 prospective objects",
+            "correct": false,
+            "explanation": "151 is the approximate diameter in meters of the moonlet Dimorphos, not the candidate object count from the Rubin Observatory survey."
+          },
+          {
+            "text": "2,400 prospective objects",
+            "correct": false,
+            "explanation": "2,400 feet is the approximate measurement given for Didymos's diameter, not the count of survey prospects."
+          }
+        ]
+      },
+      {
+        "question": "What caused the moonlet Dimorphos to appear like a small mound on the surface of Didymos in recent images captured by ESA's Hera mission?",
+        "choices": [
+          {
+            "text": "Dimorphos physically collided with Didymos and fused onto its primary surface.",
+            "correct": false,
+            "explanation": "Dimorphos remains a separate satellite orbiting Didymos at a distance of about one kilometer, not a surface mound formed by collision."
+          },
+          {
+            "text": "Atmospheric scattering in deep space blurred the open gap between the two objects.",
+            "correct": false,
+            "explanation": "Space lacks ambient atmospheric hazes, which is precisely why distance cues were absent in the two-dimensional photograph."
+          },
+          {
+            "text": "A line-of-sight alignment along the camera axis flattened spatial depth across their one-kilometer separation.",
+            "correct": true,
+            "explanation": "Because the spacecraft's camera was positioned along an axis aligning foreground Dimorphos directly with background Didymos, spatial depth was flattened in the two-dimensional photograph.",
+            "source": {
+              "label": "Hera's asteroids glimpsed in alignment",
+              "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html"
+            }
+          },
+          {
+            "text": "An automated processing error merged two distinct image files into a single composite frame.",
+            "correct": false,
+            "explanation": "The image appearance was caused by physical camera perspective and line-of-sight geometry, not a software compositing error."
+          }
+        ]
+      },
+      {
+        "question": "Why do prospective objects detected by automated survey pipelines require ongoing observational follow-up?",
+        "choices": [
+          {
+            "text": "Follow-up over longer time arcs is needed to constrain orbital parameters, rule out false positives, and prevent candidates from being lost.",
+            "correct": true,
+            "explanation": "Automated pipelines generate preliminary trajectory estimates from short time slices; long-arc follow-up is necessary to precisely constrain orbits and confirm catalog status.",
+            "source": {
+              "label": "Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data",
+              "url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html"
+            }
+          },
+          {
+            "text": "Surveys can only detect static background stars, so moving objects must be identified manually by ground telescopes.",
+            "correct": false,
+            "explanation": "Automated survey software specifically identifies moving point sources across exposures to flag prospective asteroids."
+          },
+          {
+            "text": "Each prospective target must be visited immediately by a dedicated spacecraft to verify its physical existence.",
+            "correct": false,
+            "explanation": "Space agencies can only send dedicated spacecraft missions to a tiny fraction of targets; most orbits are verified through ground-based astrometry."
+          },
+          {
+            "text": "Pipeline algorithms automatically reject all near-Earth object tracks unless validated by human operators on the same night.",
+            "correct": false,
+            "explanation": "Automated pipelines are designed to flag fast-moving near-Earth candidates automatically, which are then shared with global observational networks for extended multi-night tracking."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-11-21.html"
+  },
+  {
     "title": "Unraveling Martian Geology Through Perseverance's Imaging Suite",
     "publishedAt": "2026-12-09",
     "description": "NASA's Perseverance Mars rover uses tools like WATSON and Mastcam-Z to study geological structures including impact breccias, micro-striped grains, and canyon slope layering.",
