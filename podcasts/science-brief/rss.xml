@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 21:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Classical Motion vs Atmospheric Reality: How Drag and Gravity Shape Free Fall</title>
+      <description><![CDATA[An exploration of Newton's laws of motion comparing gravitational free fall in a vacuum to the forces acting on falling objects within Earth's atmosphere.]]></description>
+      <content:encoded><![CDATA[<p>An exploration of Newton&#x27;s laws of motion comparing gravitational free fall in a vacuum to the forces acting on falling objects within Earth&#x27;s atmosphere.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Classical%20Motion%20vs%20Atmospheric%20Reality%3A%20How%20Drag%20and%20Gravity%20Shape%20Free%20Fall">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-12-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Classical%20Motion%20vs%20Atmospheric%20Reality%3A%20How%20Drag%20and%20Gravity%20Shape%20Free%20Fall</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-12-12-09</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-12-12-09.mp3" length="11789661" type="audio/mpeg"/>
+      <itunes:title>Classical Motion vs Atmospheric Reality: How Drag and Gravity Shape Free Fall</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>19:52</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-12-12-09-cover.png"/>
+    </item>
 
     <item>
       <title>Unveiling Near-Earth Asteroids: From Hera&#x27;s Close-Ups to Rubin&#x27;s Automated Discoveries</title>

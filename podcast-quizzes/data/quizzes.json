@@ -1,5 +1,106 @@
 [
   {
+    "title": "Classical Motion vs Atmospheric Reality: How Drag and Gravity Shape Free Fall",
+    "publishedAt": "2026-12-12",
+    "description": "An exploration of Newton's laws of motion comparing gravitational free fall in a vacuum to the forces acting on falling objects within Earth's atmosphere.",
+    "tags": [
+      "Newton's Laws",
+      "Free Fall",
+      "Aerodynamics",
+      "Classical Mechanics"
+    ],
+    "questions": [
+      {
+        "question": "According to classical mechanics, what force conditions and acceleration rate define an object in true free fall within a vacuum?",
+        "choices": [
+          {
+            "text": "Gravity is the only external force acting on the object, causing all objects regardless of mass to accelerate at approximately 9.8 meters per second squared.",
+            "correct": true,
+            "explanation": "In a vacuum, air resistance is absent, leaving gravity as the sole external force. Setting weight equal to mass times acceleration causes mass to cancel out, resulting in uniform acceleration of 9.8 m/s\u00b2 for all objects.",
+            "source": {
+              "label": "Free Fall without Air Resistance",
+              "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
+            }
+          },
+          {
+            "text": "Aerodynamic drag balances gravitational force, causing lighter objects to fall at a lower acceleration than heavier objects.",
+            "correct": false,
+            "explanation": "Aerodynamic drag does not exist in a vacuum chamber, so mass does not alter the rate of acceleration."
+          },
+          {
+            "text": "Gravitational acceleration increases proportionally with object mass according to Newton's Second Law.",
+            "correct": false,
+            "explanation": "While weight increases with mass, mass cancels out mathematically when calculating acceleration under gravity alone, making gravitational acceleration constant regardless of mass."
+          },
+          {
+            "text": "Both buoyancy and gravity act simultaneously on the falling object to maintain a constant velocity.",
+            "correct": false,
+            "explanation": "Buoyancy requires a fluid medium which is not present in a vacuum, and true free fall involves constant acceleration rather than constant velocity."
+          }
+        ]
+      },
+      {
+        "question": "When an object falls through Earth's atmosphere and reaches terminal velocity, what is the relationship between the forces acting on it?",
+        "choices": [
+          {
+            "text": "The downward weight force exceeds aerodynamic drag, causing the object to accelerate indefinitely.",
+            "correct": false,
+            "explanation": "When weight exceeds drag, the object accelerates; terminal velocity is achieved only when the opposing drag force grows to equal the weight force."
+          },
+          {
+            "text": "The upward aerodynamic drag force equals the downward weight force, resulting in zero net force and constant speed.",
+            "correct": true,
+            "explanation": "As speed increases, aerodynamic drag increases until it equals weight. At this point, net force becomes zero, acceleration drops to zero, and the object moves at a constant terminal velocity in accordance with Newton's First Law.",
+            "source": {
+              "label": "Falling Object with Air Resistance",
+              "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
+            }
+          },
+          {
+            "text": "Aerodynamic drag completely cancels gravity, causing the falling object to immediately come to a complete stop.",
+            "correct": false,
+            "explanation": "Balanced forces result in zero acceleration (constant velocity), not a cessation of motion or hovering in place."
+          },
+          {
+            "text": "Aerodynamic drag decreases to zero as velocity increases, causing the object to re-enter vacuum free fall.",
+            "correct": false,
+            "explanation": "Aerodynamic drag increases as velocity increases through an atmospheric fluid; it does not decrease to zero."
+          }
+        ]
+      },
+      {
+        "question": "First published in Newton's 1686 Principia Mathematica, what principle is established by Newton's First Law of Motion?",
+        "choices": [
+          {
+            "text": "Every object requires a continuous external net force to maintain a uniform speed in a straight line.",
+            "correct": false,
+            "explanation": "Newton's First Law states that uniform motion continues without needing a net external force; external forces alter motion rather than maintain it."
+          },
+          {
+            "text": "Acceleration is directly proportional to net force and inversely proportional to object mass.",
+            "correct": false,
+            "explanation": "This statement defines Newton's Second Law of Motion (F = m * a), not Newton's First Law."
+          },
+          {
+            "text": "Every object remains at rest or in uniform motion in a straight line unless compelled to change its state by an external force.",
+            "correct": true,
+            "explanation": "Newton's First Law defines inertia, establishing that an object maintains its velocity (or state of rest) as long as the net external force acting on it is zero.",
+            "source": {
+              "label": "Aircraft Motion \u2013 Newton\u2019s first law",
+              "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
+            }
+          },
+          {
+            "text": "An object in motion will spontaneously convert translational movement into rotational attitude changes.",
+            "correct": false,
+            "explanation": "Newton's First Law indicates that an object's state of motion remains unchanged unless acted upon by external forces."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-12-09.html"
+  },
+  {
     "title": "Sustainable Lunar Infrastructure: ISS Testing, International Partnerships, and Commercial Logistics for NASA's Moon Base",
     "publishedAt": "2026-12-11",
     "description": "NASA is advancing off-world infrastructure for long-term Moon base sustainability through International Space Station microgravity technology testing, an international agreement with Italy for a Multi-Purpose Habitation module, and commercial logistics support contracts.",
