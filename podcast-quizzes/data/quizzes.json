@@ -202,6 +202,107 @@
     "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-14-04.html"
   },
   {
+    "title": "Unpacking the Geminid Meteor Shower and 3200 Phaethon",
+    "publishedAt": "2026-12-14",
+    "description": "An exploration of the Geminid meteor shower and its unusual parent object, asteroid 3200 Phaethon, using ground-based observations.",
+    "tags": [
+      "astronomy",
+      "meteors",
+      "Phaethon",
+      "Geminids"
+    ],
+    "questions": [
+      {
+        "question": "According to classic stream surveys published in Meteoritics, what are the visual radiant coordinates for the Geminid meteor stream?",
+        "choices": [
+          {
+            "text": "Right ascension around 112 degrees and declination near plus 32 degrees.",
+            "correct": true,
+            "explanation": "Classic stream surveys published in Meteoritics place the Geminid radiant at a right ascension of approximately 112 degrees and declination near plus 32 degrees in the constellation Gemini.",
+            "source": {
+              "label": "THE VISUAL RADIANT AND ACTIVITY OF THE GEMINID METEOR STREAM*",
+              "url": "https://doi.org/10.1111/j.1945-5100.1955.tb01360.x"
+            }
+          },
+          {
+            "text": "Right ascension around 32 degrees and declination near plus 112 degrees.",
+            "correct": false,
+            "explanation": "This choice transposes the coordinates; the survey places the right ascension near 112 degrees and the declination near plus 32 degrees."
+          },
+          {
+            "text": "Right ascension around 45 degrees and declination near plus 58 degrees.",
+            "correct": false,
+            "explanation": "These numbers represent the measured linear polarization percentages of Phaethon's surface at large phase angles, not radiant coordinates."
+          },
+          {
+            "text": "Right ascension around 0 degrees and declination near 0 degrees.",
+            "correct": false,
+            "explanation": "This places the radiant at the celestial equator, whereas the Geminid radiant is located in Gemini at right ascension ~112 degrees and declination ~+32 degrees."
+          }
+        ]
+      },
+      {
+        "question": "Based on thermal infrared observations from the WISE satellite, what upper limit is placed on asteroid 3200 Phaethon's current dust-shedding rate?",
+        "choices": [
+          {
+            "text": "About two hundred kilograms per second.",
+            "correct": false,
+            "explanation": "This value is two orders of magnitude higher than the observed upper limit of approximately two kilograms per second."
+          },
+          {
+            "text": "About two kilograms per second.",
+            "correct": true,
+            "explanation": "Thermal infrared measurements from WISE constrain Phaethon's current mass loss rate to an upper limit of about two kilograms per second, which is far too low to account for the total estimated stream mass over its lifetime.",
+            "source": {
+              "label": "WISE/NEOWISE Multiepoch Imaging of the Potentially Geminid-related Asteroids: (3200) Phaethon, 2005 UD, and 1999 YC",
+              "url": "https://doi.org/10.3847/1538-3881/ac8c37"
+            }
+          },
+          {
+            "text": "Ten to one hundred trillion kilograms per second.",
+            "correct": false,
+            "explanation": "Ten to one hundred trillion kilograms is the estimated total mass of the entire Geminid meteor stream, not Phaethon's current per-second ejection rate."
+          },
+          {
+            "text": "Thirty-five kilometers per second.",
+            "correct": false,
+            "explanation": "Thirty-five kilometers per second is the speed at which Geminid meteoroids enter Earth's atmosphere, not a dust-shedding mass rate."
+          }
+        ]
+      },
+      {
+        "question": "What unexpected result was found when comparing Geminid models with Parker Solar Probe (PSP/WISPR) observations of the Phaethon dust trail?",
+        "choices": [
+          {
+            "text": "The core of the dust trail was located interior to Phaethon's orbit, exactly matching Poynting-Robertson drag models.",
+            "correct": false,
+            "explanation": "While models predicted the core would lie interior to Phaethon's orbit due to Poynting-Robertson drag, PSP/WISPR observations actually detected the core exterior to its orbit."
+          },
+          {
+            "text": "No dust trail was detected because Poynting-Robertson drag had completely cleared all particles from space.",
+            "correct": false,
+            "explanation": "Parker Solar Probe did detect the dense core of the dust trail; the surprising finding was its spatial position relative to Phaethon's orbit."
+          },
+          {
+            "text": "The observed dust trail core sits exterior to Phaethon's orbit, contrary to model predictions that it should lie interior due to Poynting-Robertson drag.",
+            "correct": true,
+            "explanation": "Poynting-Robertson drag causes dust to lose energy and move inward over time, so models predicted an interior trail; finding the dense core exterior to Phaethon's orbit complicates standard stream formation models.",
+            "source": {
+              "label": "A Comparison of Geminid Models with the PSP/WISPR-observed Phaethon Dust Trail",
+              "url": "https://doi.org/10.3847/1538-4357/adc801"
+            }
+          },
+          {
+            "text": "The dust trail was found to be moving in a retrograde orbit opposite to both Earth and Phaethon.",
+            "correct": false,
+            "explanation": "The dust trail shares Phaethon's orbit track; the observed anomaly was its radial location (exterior rather than interior) relative to Phaethon's orbit."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-14-09.html"
+  },
+  {
     "title": "Classical Motion vs Atmospheric Reality: How Drag and Gravity Shape Free Fall",
     "publishedAt": "2026-12-12",
     "description": "An exploration of Newton's laws of motion comparing gravitational free fall in a vacuum to the forces acting on falling objects within Earth's atmosphere.",
