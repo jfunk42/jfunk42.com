@@ -1,5 +1,106 @@
 [
   {
+    "title": "jFunk42 Science Brief: Rethinking Cosmic Transients and Deep-Space Surveying",
+    "publishedAt": "2026-12-14",
+    "description": "This episode examines how wide-field imagery from NASA's Roman Space Telescope and the anomalous profile of GRB 261010A challenge traditional astronomical taxonomies of stellar dynamics and high-energy explosions.",
+    "tags": [
+      "astronomy",
+      "Roman Space Telescope",
+      "gamma-ray bursts",
+      "astrophysics"
+    ],
+    "questions": [
+      {
+        "question": "In the first wide-angle observations from NASA's Nancy Grace Roman Space Telescope, which specific structure of the Large Magellanic Cloud did the telescope target to capture over ten million glowing stars?",
+        "choices": [
+          {
+            "text": "The bar of stars offset from the center of the galaxy",
+            "correct": true,
+            "explanation": "The transcript states that Roman centered its optics on the bar of stars offset from the middle of the Large Magellanic Cloud, imaging more than ten million tangerine stars.",
+            "source": {
+              "label": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+              "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html"
+            }
+          },
+          {
+            "text": "The supermassive black hole event horizon at the exact galactic center",
+            "correct": false,
+            "explanation": "The telescope targeted the offset bar of stars in the LMC, not a central supermassive black hole event horizon."
+          },
+          {
+            "text": "The outer dark matter halo surrounding the Magellanic Stream",
+            "correct": false,
+            "explanation": "Roman imaged the massive stellar population across the LMC's offset central bar rather than its outer dark matter halo."
+          },
+          {
+            "text": "A dense globular cluster situated far out in the galactic halo",
+            "correct": false,
+            "explanation": "The observation focused on the offset central bar of stars within the Large Magellanic Cloud dwarf galaxy, not an isolated globular cluster."
+          }
+        ]
+      },
+      {
+        "question": "Why does the gamma-ray burst GRB 261010A challenge standard theoretical taxonomies in high-energy astrophysics?",
+        "choices": [
+          {
+            "text": "It exhibited a long duration, which normally points to a massive star collapse, but showed properties hinting at a compact object merger.",
+            "correct": true,
+            "explanation": "The podcast explains that long-duration bursts traditionally suggest collapsing massive stars, but GRB 261010A exhibited uncovered properties hinting at a compact object merger instead.",
+            "source": {
+              "label": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
+              "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html"
+            }
+          },
+          {
+            "text": "It was a sub-millisecond burst that produced light only in the optical spectrum without gamma radiation.",
+            "correct": false,
+            "explanation": "GRB 261010A exhibited a long duration and was analyzed as a high-energy gamma-ray burst, not a sub-millisecond optical burst."
+          },
+          {
+            "text": "It originated within our solar system, disproving the assumption that gamma-ray bursts are extra-galactic.",
+            "correct": false,
+            "explanation": "GRB 261010A was observed as a deep-space cosmic transient, not an event taking place inside our solar system."
+          },
+          {
+            "text": "It proved that short-duration bursts exclusively originate from collapsing massive stars.",
+            "correct": false,
+            "explanation": "Historically, short bursts were linked to compact object mergers and long bursts to massive star collapse; GRB 261010A challenged this by being a long burst with merger hints."
+          }
+        ]
+      },
+      {
+        "question": "What type of cosmic object is the Large Magellanic Cloud targeted by NASA's Roman Space Telescope?",
+        "choices": [
+          {
+            "text": "A dwarf galaxy caught in orbit around the Milky Way galaxy",
+            "correct": true,
+            "explanation": "The podcast explicitly describes the Large Magellanic Cloud as a dwarf galaxy caught in orbit around our own Milky Way galaxy.",
+            "source": {
+              "label": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+              "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html"
+            }
+          },
+          {
+            "text": "A massive elliptical galaxy located near the core of the Virgo Cluster",
+            "correct": false,
+            "explanation": "The Large Magellanic Cloud is a dwarf galaxy orbiting the Milky Way, not a massive elliptical galaxy in the Virgo Cluster."
+          },
+          {
+            "text": "An isolated spiral galaxy located millions of light-years outside our Local Group",
+            "correct": false,
+            "explanation": "The Large Magellanic Cloud is not an isolated galaxy outside the Local Group, but a dwarf companion galaxy orbiting the Milky Way."
+          },
+          {
+            "text": "A giant lenticular galaxy that has completely ceased new star formation",
+            "correct": false,
+            "explanation": "The transcript notes that the Large Magellanic Cloud is a dwarf galaxy actively displaying over ten million glowing stars across its offset bar."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-14-03.html"
+  },
+  {
     "title": "Classical Motion vs Atmospheric Reality: How Drag and Gravity Shape Free Fall",
     "publishedAt": "2026-12-12",
     "description": "An exploration of Newton's laws of motion comparing gravitational free fall in a vacuum to the forces acting on falling objects within Earth's atmosphere.",

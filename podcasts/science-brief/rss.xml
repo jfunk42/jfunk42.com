@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>jFunk42 Science Brief: Rethinking Cosmic Transients and Deep-Space Surveying</title>
+      <description><![CDATA[This episode examines how wide-field imagery from NASA's Roman Space Telescope and the anomalous profile of GRB 261010A challenge traditional astronomical taxonomies of stellar dynamics and high-energy explosions.]]></description>
+      <content:encoded><![CDATA[<p>This episode examines how wide-field imagery from NASA&#x27;s Roman Space Telescope and the anomalous profile of GRB 261010A challenge traditional astronomical taxonomies of stellar dynamics and high-energy explosions.</p><p><a href="https://jfunk42.com/podcast-quizzes/#jFunk42%20Science%20Brief%3A%20Rethinking%20Cosmic%20Transients%20and%20Deep-Space%20Surveying">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-14-03.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#jFunk42%20Science%20Brief%3A%20Rethinking%20Cosmic%20Transients%20and%20Deep-Space%20Surveying</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-12-14-03</guid>
+      <pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-12-14-03.mp3" length="12615237" type="audio/mpeg"/>
+      <itunes:title>jFunk42 Science Brief: Rethinking Cosmic Transients and Deep-Space Surveying</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>21:05</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-12-14-03-cover.png"/>
+    </item>
 
     <item>
       <title>Classical Motion vs Atmospheric Reality: How Drag and Gravity Shape Free Fall</title>
