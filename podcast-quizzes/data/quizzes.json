@@ -101,6 +101,107 @@
     "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-14-03.html"
   },
   {
+    "title": "Navigating Climate Predictability and Marine Ecosystem Risks",
+    "publishedAt": "2026-12-14",
+    "description": "This episode explores recent advancements in long-lead marine heat wave forecasting, the impact of internal climate variability on environmental risk models, and the compounding effects of Arctic greening and ocean acidification.",
+    "tags": [
+      "Marine Heat Waves",
+      "Climate Modeling",
+      "Ocean Acidification",
+      "Internal Variability"
+    ],
+    "questions": [
+      {
+        "question": "How can scientists predict catastrophic marine heat waves months or years in advance, according to recent ocean physics research?",
+        "choices": [
+          {
+            "text": "By tracking slow subsurface thermal anomalies and monitoring how ocean heat content moves across basins using coupled ocean-atmosphere models.",
+            "correct": true,
+            "explanation": "Because water has a high heat capacity, subsurface thermal anomalies move sluggishly compared to the atmosphere, allowing coupled models to track hidden ocean heat content long before surface heat waves hit coral reefs.",
+            "source": {
+              "label": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+              "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html"
+            }
+          },
+          {
+            "text": "By analyzing high-frequency atmospheric wind gusts to detect immediate surface temperature shifts.",
+            "correct": false,
+            "explanation": "Atmospheric winds shift rapidly like a nimble sailboat and provide short-term weather signals rather than long-lead multi-year forecasts."
+          },
+          {
+            "text": "By measuring shallow bathymetry and localized tidal flushing patterns exclusively using high-resolution satellite radar.",
+            "correct": false,
+            "explanation": "Global long-lead predictions rely on coarse physical models tracking ocean heat content rather than fine-scale satellite radar bathymetry measurements."
+          },
+          {
+            "text": "By assuming ocean thermal dynamics operate identically across 100-meter microclimates and open ocean basins.",
+            "correct": false,
+            "explanation": "Microclimates differ from open ocean grids because missing coastal fluid dynamics and spatial smoothing degrade signals when zooming in on localized reefs."
+          }
+        ]
+      },
+      {
+        "question": "According to research discussed in the podcast regarding internal climate variability, how does unforced natural randomness affect global impact projections such as crop yields?",
+        "choices": [
+          {
+            "text": "Internal variability causes less spread in crop yield projections than in regional temperature projections because biological systems buffer weather fluctuations.",
+            "correct": false,
+            "explanation": "The podcast notes that internal variability amplifies when translated to real-world impacts, creating more spread in crop yield projections than in temperature projections alone."
+          },
+          {
+            "text": "Internal climate variability amplifies when translated to crop yields, causing over twice as much projection spread for global maize yields as for regional temperature projections alone.",
+            "correct": true,
+            "explanation": "Research published in Earth's Future showed that unforced natural noise amplifies when translated into real-world impacts, resulting in more than double the projection spread for global maize yields compared to regional temperature projections.",
+            "source": {
+              "label": "Global Impact Assessment of Internal Climate Variability on Maize Yield Under Climate Change",
+              "url": "https://doi.org/10.1029/2024ef004888"
+            }
+          },
+          {
+            "text": "Unforced natural climate noise vanishes completely over multi-decadal planning horizons as greenhouse gas forcing takes over.",
+            "correct": false,
+            "explanation": "Forced climate change shifts long-term odds, but unforced natural variability continues to cause random multi-decade dry spells and extreme spikes."
+          },
+          {
+            "text": "The scatter in projected crop yields is caused entirely by structural model uncertainty rather than initial condition variance.",
+            "correct": false,
+            "explanation": "While structural uncertainty (differing model physics) exists, unforced internal variability specifically stems from initial condition variance and amplifies in yield projections."
+          }
+        ]
+      },
+      {
+        "question": "How does atmospheric carbon dioxide uptake drive ocean acidification in the Arctic compared to seasonal freshwater meltwater dilution?",
+        "choices": [
+          {
+            "text": "Freshwater meltwater increases total alkalinity and carbonate ion concentrations, counteracting atmospheric carbonic acid accumulation.",
+            "correct": false,
+            "explanation": "Freshwater runoff has very low alkalinity, meaning it dilutes carbonate ions and lowers mineral saturation states rather than increasing alkalinity."
+          },
+          {
+            "text": "Seasonal freshwater runoff is the sole driver of ocean corrosive conditions, meaning atmospheric carbon absorption plays no role in background saturation.",
+            "correct": false,
+            "explanation": "While summer runoff causes temporary drops in alkalinity, atmospheric carbon uptake relentlessly lowers the baseline saturation state year after year."
+          },
+          {
+            "text": "Atmospheric carbon absorption actively increases dissolved inorganic carbon to lower the multi-year saturation baseline, whereas freshwater runoff temporarily drops alkalinity and carbonate ion concentrations.",
+            "correct": true,
+            "explanation": "Atmospheric gas exchange steadily adds dissolved inorganic carbon to lower the multi-year ocean saturation baseline, while seasonal summer meltwater temporarily dilutes alkalinity and carbonate ion concentrations.",
+            "source": {
+              "label": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+              "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html"
+            }
+          },
+          {
+            "text": "Cold Arctic surface waters absorb far less atmospheric carbon dioxide than warm tropical waters, making river runoff the primary source of carbon build-up.",
+            "correct": false,
+            "explanation": "Cold water acts as a cold carbon sponge, absorbing carbon dioxide far more readily than warm water."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-14-04.html"
+  },
+  {
     "title": "Classical Motion vs Atmospheric Reality: How Drag and Gravity Shape Free Fall",
     "publishedAt": "2026-12-12",
     "description": "An exploration of Newton's laws of motion comparing gravitational free fall in a vacuum to the forces acting on falling objects within Earth's atmosphere.",

@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 03:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Navigating Climate Predictability and Marine Ecosystem Risks</title>
+      <description><![CDATA[This episode explores recent advancements in long-lead marine heat wave forecasting, the impact of internal climate variability on environmental risk models, and the compounding effects of Arctic greening and ocean acidification.]]></description>
+      <content:encoded><![CDATA[<p>This episode explores recent advancements in long-lead marine heat wave forecasting, the impact of internal climate variability on environmental risk models, and the compounding effects of Arctic greening and ocean acidification.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Navigating%20Climate%20Predictability%20and%20Marine%20Ecosystem%20Risks">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-14-04.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Navigating%20Climate%20Predictability%20and%20Marine%20Ecosystem%20Risks</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-12-14-04</guid>
+      <pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-12-14-04.mp3" length="12531501" type="audio/mpeg"/>
+      <itunes:title>Navigating Climate Predictability and Marine Ecosystem Risks</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>21:18</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-12-14-04-cover.png"/>
+    </item>
 
     <item>
       <title>jFunk42 Science Brief: Rethinking Cosmic Transients and Deep-Space Surveying</title>
