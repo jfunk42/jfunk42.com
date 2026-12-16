@@ -1,5 +1,106 @@
 [
   {
+    "title": "jFunk42 Science Brief: Mapping Heliospheric Boundaries and Hidden Cosmic Structures",
+    "publishedAt": "2026-12-16",
+    "description": "This episode analyzes recent astronomical observations of outer heliospheric boundaries, rotating solar filaments, and dark star-forming nebulae to evaluate how magnetic fields and dense gas shape solar and interstellar environments.",
+    "tags": [
+      "heliosphere",
+      "solar wind",
+      "astronomy",
+      "interstellar dust"
+    ],
+    "questions": [
+      {
+        "question": "What happens in magnetohydrodynamic (MHD) simulations of corotating interaction regions when detailed synoptic photospheric magnetic maps are used instead of simplified dipole models?",
+        "choices": [
+          {
+            "text": "The predicted locations of fast and slow solar wind boundaries and compression shocks shift dramatically during outward propagation.",
+            "correct": true,
+            "explanation": "Detailed synoptic magnetic maps alter the baseline boundary conditions in MHD simulations, shifting the predicted locations of solar wind streams and compression shocks from the Sun out to 30 AU.",
+            "source": {
+              "label": "MHD-simulation of corotating interaction regions in the heliosphere using different boundary conditions and codes",
+              "url": "https://doi.org/10.12737/stp-114202511"
+            }
+          },
+          {
+            "text": "The calculated transit time for solar wind particles traveling to the heliopause is reduced to under one week.",
+            "correct": false,
+            "explanation": "Solar wind particles take several months to over a year to travel out to the heliopause and return as neutral atoms, not less than one week."
+          },
+          {
+            "text": "Energetic neutral atoms lose their angular precision because interstellar magnetic fields bend their paths.",
+            "correct": false,
+            "explanation": "Energetic neutral atoms are electrically neutral, so magnetic fields do not deflect them on their flight back toward Earth, preserving high angular precision."
+          },
+          {
+            "text": "Daily high-frequency surface sampling eliminates the need for long-term multi-year calibration baselines.",
+            "correct": false,
+            "explanation": "High-frequency sampling within the noise floor can mask cumulative long-term trends and overfit transient solar weather without stable baselines across solar cycles."
+          }
+        ]
+      },
+      {
+        "question": "According to multi-wavelength infrared observations of the dust surrounding the NGC 7023 nebula, what dust temperature range was derived?",
+        "choices": [
+          {
+            "text": "Dust color temperatures ranging from 21 K to over 100 K.",
+            "correct": true,
+            "explanation": "Infrared survey data from 12 to 140 micrometers were used to determine dust color temperatures between 21 K and over 100 K as well as the total dust mass around NGC 7023.",
+            "source": {
+              "label": "Dust properties around NGC 7023 nebula in interstellar medium using IRIS, AKARI, and WISE survery",
+              "url": "https://doi.org/10.3126/hp.v10i1.55277"
+            }
+          },
+          {
+            "text": "Dust core temperatures ranging from 2,000 K to 5,000 K.",
+            "correct": false,
+            "explanation": "Interstellar nebular dust clouds like NGC 7023 are cold environments with temperatures between 21 K and over 100 K, not thousands of Kelvin."
+          },
+          {
+            "text": "Dust color temperatures that remain perfectly uniform at absolute zero across all wavelengths.",
+            "correct": false,
+            "explanation": "Thermal infrared measurements demonstrate a temperature variation across the region ranging from 21 K to over 100 K."
+          },
+          {
+            "text": "Dust temperatures that fluctuate strictly according to the Sun's 11-year solar magnetic cycle.",
+            "correct": false,
+            "explanation": "The 11-year solar magnetic cycle governs solar wind output from our Sun, not the thermal properties of distant interstellar dust nebulae like NGC 7023."
+          }
+        ]
+      },
+      {
+        "question": "What are solar filaments on the rotating Sun, and how do they appear in line-of-sight solar surface images?",
+        "choices": [
+          {
+            "text": "They are dense, cool plasma suspended by magnetic fields, appearing as long, dark ribbons projected against the bright solar disk.",
+            "correct": true,
+            "explanation": "Solar filaments consist of cool, dense plasma supported above the solar surface by magnetic forces, which absorbs background light and appears as dark ribbons in line-of-sight imagery.",
+            "source": {
+              "label": "APOD: 2026 December 15 \u2013 Filaments on the Rotating Sun",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+            }
+          },
+          {
+            "text": "They are solid bands of cosmic dust blocking charged solar wind streams near the Earth's upper atmosphere.",
+            "correct": false,
+            "explanation": "Filaments are streams of magnetized solar plasma high above the Sun's surface, not solid bands of cosmic dust near Earth."
+          },
+          {
+            "text": "They are streams of energetic neutral atoms produced when solar wind ions collide with planetary atmospheres.",
+            "correct": false,
+            "explanation": "Energetic neutral atoms are generated at the distant boundary of the heliosphere via charge exchange, whereas solar filaments are magnetized plasma structures on the Sun."
+          },
+          {
+            "text": "They are bright infrared emissions produced by circumstellar disks inside star-forming nebulae.",
+            "correct": false,
+            "explanation": "Solar filaments appear dark in optical absorption against the bright solar surface, rather than bright infrared emissions from star-forming nebular disks."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-16-09.html"
+  },
+  {
     "title": "jFunk42 Science Brief: Rethinking Cosmic Transients and Deep-Space Surveying",
     "publishedAt": "2026-12-14",
     "description": "This episode examines how wide-field imagery from NASA's Roman Space Telescope and the anomalous profile of GRB 261010A challenge traditional astronomical taxonomies of stellar dynamics and high-energy explosions.",
