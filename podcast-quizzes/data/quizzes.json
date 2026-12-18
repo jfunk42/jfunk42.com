@@ -1,5 +1,106 @@
 [
   {
+    "title": "Red Planet Biosignatures: Rock Cores vs. Thin-Air Microbes",
+    "publishedAt": "2026-12-18",
+    "description": "This episode examines current Mars exploration strategies, contrasting traditional liquid-water-centered astrobiology targets with theoretical atmospheric microbial metabolism hypotheses and ongoing surface sampling operations.",
+    "tags": [
+      "Mars Exploration",
+      "Astrobiology",
+      "Perseverance Rover",
+      "Biosignatures"
+    ],
+    "questions": [
+      {
+        "question": "What physical constraint is highlighted in the podcast as a major hurdle for Jan \u0160pa\u010dek's theoretical atmospheric microbial metabolism hypothesis?",
+        "choices": [
+          {
+            "text": "Mars' surface atmospheric pressure of around 600 Pascals reduces diffusive flux, requiring high kinetic efficiency to harvest trace gases.",
+            "correct": true,
+            "explanation": "At an average surface pressure of around 600 Pascals (less than one percent of Earth's), the collision rate of gas molecules with cellular membranes drops significantly, making gas uptake difficult without extraordinary metabolic efficiency.",
+            "source": {
+              "label": "Could hungry Martian microbes be breathing in the Red Planet's thin air?",
+              "url": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html"
+            }
+          },
+          {
+            "text": "Mars' atmosphere contains zero hydrogen or carbon monoxide, preventing any possible chemosynthetic reaction.",
+            "correct": false,
+            "explanation": "The podcast notes that trace gases like hydrogen and carbon monoxide do exist on Mars; the primary constraint is the thin atmospheric pressure limiting diffusive flux, not a total absence of trace gases."
+          },
+          {
+            "text": "High surface gravity on Mars causes atmospheric gases to settle into dense, completely unreactive surface layers.",
+            "correct": false,
+            "explanation": "Mars has lower surface gravity than Earth, and the challenge discussed is the very low atmospheric pressure of approximately 600 Pascals rather than high gravity or dense gas settling."
+          },
+          {
+            "text": "Atmospheric gas molecules are instantly destroyed by solar radiation before encountering cellular membranes.",
+            "correct": false,
+            "explanation": "The key physical limitation cited in the transcript is the low rate of molecular collisions with cell membranes (diffusive flux) due to low pressure, not immediate solar destruction of gas molecules."
+          }
+        ]
+      },
+      {
+        "question": "Which micro-stratigraphic sedimentary features did the Curiosity rover document in Gale Crater around Sols 5097\u20135103?",
+        "choices": [
+          {
+            "text": "Subterranean lava tubes filled with flowing liquid water channels.",
+            "correct": false,
+            "explanation": "Curiosity observed surface sedimentary rock formations, not subterranean lava tubes with liquid water."
+          },
+          {
+            "text": "Flaky rock layers sprinkled with dark pebbles.",
+            "correct": true,
+            "explanation": "As noted in the Curiosity blog update for Sols 5097\u20135103 and discussed in the transcript, Curiosity documented flaky rock layers sprinkled with dark pebbles while mapping micro-stratigraphic history in Gale Crater.",
+            "source": {
+              "label": "Curiosity Blog, Sols 5097\u20135103: Flaky Layers and a Sprinkling of Dark Pebbles",
+              "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
+            }
+          },
+          {
+            "text": "Discarded titanium sample cores left behind by earlier lander missions.",
+            "correct": false,
+            "explanation": "The observations focused on natural Martian sedimentary beds, not human-made titanium sample tubes."
+          },
+          {
+            "text": "Massive pure-iron meteorites embedded within carbonate lake sediments.",
+            "correct": false,
+            "explanation": "The documented geological layers around Sols 5097\u20135103 consisted of delicate, flaky rock layers and dark pebbles, not massive iron meteorites."
+          }
+        ]
+      },
+      {
+        "question": "How could chiral gas chromatography in terrestrial laboratories determine whether organic molecules in returned Martian samples are biological in origin?",
+        "choices": [
+          {
+            "text": "By measuring the total gamma-radiation emission rates of core sample surfaces.",
+            "correct": false,
+            "explanation": "Chiral gas chromatography separates and measures stereoisomers and molecular handedness, not surface gamma-radiation decay."
+          },
+          {
+            "text": "By incinerating samples at extreme temperatures to convert minerals into noble gas isotopes.",
+            "correct": false,
+            "explanation": "Chiral gas chromatography evaluates organic stereoisomer configurations using specialized stationary phases rather than incinerating samples into noble gas isotopes."
+          },
+          {
+            "text": "By using specialized beta-cyclodextrin stationary phases to resolve enantiomers and identify specific molecular handedness.",
+            "correct": true,
+            "explanation": "Chiral gas chromatography with specialized stationary phases like beta-cyclodextrin can resolve hydrocarbon enantiomers (such as S- and R-4-methyloctane stereoisomers) to detect the biological handedness of organic compounds.",
+            "source": {
+              "label": "Absolute Configuration of Aliphatic Hydrocarbon Enantiomers Identified by Gas Chromatography: Theorized Application for Isoprenoid Alkanes and the Search of Molecular Biosignatures on Mars",
+              "url": "https://doi.org/10.3390/sym14020326"
+            }
+          },
+          {
+            "text": "By counting microscopic fossil cell walls using low-resolution optical camera lenses.",
+            "correct": false,
+            "explanation": "Chiral gas chromatography is a chemical analysis method focused on molecular enantiomers and chemical handedness, not visual cell counting with camera lenses."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-18-09.html"
+  },
+  {
     "title": "jFunk42 Science Brief: Mapping Heliospheric Boundaries and Hidden Cosmic Structures",
     "publishedAt": "2026-12-16",
     "description": "This episode analyzes recent astronomical observations of outer heliospheric boundaries, rotating solar filaments, and dark star-forming nebulae to evaluate how magnetic fields and dense gas shape solar and interstellar environments.",
