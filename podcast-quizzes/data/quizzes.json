@@ -101,6 +101,107 @@
     "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-21-09.html"
   },
   {
+    "title": "Deforming Ice Shelves and Shifting Southern Ocean Ecosystems",
+    "publishedAt": "2026-12-21",
+    "description": "This brief evaluates recent findings on how salinity accelerates Antarctic ice shelf creep alongside ecological impacts driven by shrinking Southern Ocean sea ice.",
+    "tags": [
+      "Antarctica",
+      "Glaciology",
+      "Marine Ecosystems",
+      "Sea Ice"
+    ],
+    "questions": [
+      {
+        "question": "Why does marine ice at the base of an ice shelf creep toward the ocean faster than meteoric ice under identical gravitational stress?",
+        "choices": [
+          {
+            "text": "Trapped liquid brine pockets between ice crystals facilitate grain-boundary sliding, significantly lowering the ice's effective viscosity.",
+            "correct": true,
+            "explanation": "Microstructural analysis reveals that liquid salt brine inclusions break up the rigid crystalline lattice of pure ice, enabling crystals to slide past one another via grain-boundary sliding.",
+            "source": {
+              "label": "The salty depths of ice shelves may creep a bit faster than we thought",
+              "url": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html"
+            }
+          },
+          {
+            "text": "Marine ice is exposed to colder surface atmospheric temperatures that accelerate crystal fracturing.",
+            "correct": false,
+            "explanation": "Marine ice forms on the underside of the shelf in contact with ocean water rather than the surface atmosphere, and it deforms via grain-boundary sliding rather than atmospheric fracturing."
+          },
+          {
+            "text": "Dense meteoric ice contains far higher salt concentrations that make it expand rapidly.",
+            "correct": false,
+            "explanation": "Meteoric ice is formed from compacted snowfall and is pure freshwater ice, whereas marine ice is the salt-rich ice layer."
+          },
+          {
+            "text": "Ocean currents physically push the rigid marine ice layer faster than gravitational weight stresses the shelf.",
+            "correct": false,
+            "explanation": "The accelerated creep is driven by internal salt-induced softening and lower effective viscosity under self-weight stress, rather than ocean currents pushing a rigid block."
+          }
+        ]
+      },
+      {
+        "question": "How does winter and spring sea ice coverage influence Antarctic krill recruitment according to population modeling near the Antarctic Peninsula?",
+        "choices": [
+          {
+            "text": "Krill recruitment increases continuously as sea ice extent grows, with maximum recruitment occurring under total ice cover.",
+            "correct": false,
+            "explanation": "Overly extensive and persistent sea ice blocks sunlight, limiting spring phytoplankton blooms and open-water feeding grounds necessary for recruitment."
+          },
+          {
+            "text": "Successful recruitment occurs only within a narrow window of sea ice area, as too little ice destroys nursery habitat while too much blocks light for spring blooms.",
+            "correct": true,
+            "explanation": "Research shows krill recruitment is non-linear and requires a specific range of ice extent to provide adequate ice-algae nursery habitat without suppressing spring algal blooms.",
+            "source": {
+              "label": "Connecting recruitment of Antarctic krill and sea ice",
+              "url": "https://doi.org/10.4319/lo.2009.54.3.0799"
+            }
+          },
+          {
+            "text": "Sea ice coverage has no impact on recruitment because larval krill feed exclusively on open-ocean deep-water detritus.",
+            "correct": false,
+            "explanation": "Larval krill (furcilia) rely heavily on ice algae living in brine channels beneath sea ice as their primary winter food source."
+          },
+          {
+            "text": "Recruitment reaches peak levels only when sea ice completely melts prior to the onset of winter.",
+            "correct": false,
+            "explanation": "Early or complete loss of seasonal sea ice causes high winter mortality among juvenile krill due to the collapse of their under-ice feeding habitat."
+          }
+        ]
+      },
+      {
+        "question": "What physical mechanism restricts commercial krill fishing vessels from harvesting swarms deep within heavy floating pack ice?",
+        "choices": [
+          {
+            "text": "Continuous pumping systems freeze solid when operating in water with any floating ice present.",
+            "correct": false,
+            "explanation": "The operational limit is caused by hull and trawl net resistance in floating ice conditions, not instantaneous mechanical freezing of pumping equipment."
+          },
+          {
+            "text": "Floating ice lowers ocean salinity to levels that chemically decompose continuous trawl nets.",
+            "correct": false,
+            "explanation": "The study evaluated physical hydrodynamics and ice drag on ship structures, not chemical breakdown of trawl nets due to salinity changes."
+          },
+          {
+            "text": "Hydrodynamic drag and ice resistance on the vessel hull and trawl net increase rapidly with higher ice concentrations and vessel speeds.",
+            "correct": true,
+            "explanation": "Modelling shows that ice resistance acting on the ship and trawl net reaches a sharp threshold under floating ice conditions, establishing physical limits on where fleets can operate.",
+            "source": {
+              "label": "Study on ice resistance of Antarctic krill ship with trawl under floating ice sea conditions",
+              "url": "https://doi.org/10.3389/fmars.2024.1357331"
+            }
+          },
+          {
+            "text": "International maritime regulations automatically shut down vessel propulsion systems upon entering ice pack zones.",
+            "correct": false,
+            "explanation": "Vessel operations are constrained by physical drag forces and operational hydrodynamics, not automated regulatory shut-off systems."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-21-16.html"
+  },
+  {
     "title": "Red Planet Biosignatures: Rock Cores vs. Thin-Air Microbes",
     "publishedAt": "2026-12-18",
     "description": "This episode examines current Mars exploration strategies, contrasting traditional liquid-water-centered astrobiology targets with theoretical atmospheric microbial metabolism hypotheses and ongoing surface sampling operations.",
