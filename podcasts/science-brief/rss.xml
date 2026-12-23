@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>El Niño Hydrological Extremes: Contrasting Drought in Mozambique and Mudslides in Peru</title>
+      <description><![CDATA[While individuals frequently check weather near me during local storms, global atmospheric phenomena like El Niño drive severe regional hydroclimate extremes ranging from prolonged agricultural droughts in Mozambique to fatal mudslides in Peru.]]></description>
+      <content:encoded><![CDATA[<p>While individuals frequently check weather near me during local storms, global atmospheric phenomena like El Niño drive severe regional hydroclimate extremes ranging from prolonged agricultural droughts in Mozambique to fatal mudslides in Peru.</p><p><a href="https://jfunk42.com/podcast-quizzes/#El%20Ni%C3%B1o%20Hydrological%20Extremes%3A%20Contrasting%20Drought%20in%20Mozambique%20and%20Mudslides%20in%20Peru">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-23-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#El%20Ni%C3%B1o%20Hydrological%20Extremes%3A%20Contrasting%20Drought%20in%20Mozambique%20and%20Mudslides%20in%20Peru</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2026-12-23-09</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2026-12-23-09.mp3" length="12035349" type="audio/mpeg"/>
+      <itunes:title>El Niño Hydrological Extremes: Contrasting Drought in Mozambique and Mudslides in Peru</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>20:27</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2026-12-23-09-cover.png"/>
+    </item>
 
     <item>
       <title>Deforming Ice Shelves and Shifting Southern Ocean Ecosystems</title>

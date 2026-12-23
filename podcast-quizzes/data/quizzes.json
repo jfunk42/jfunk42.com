@@ -1,5 +1,106 @@
 [
   {
+    "title": "El Ni\u00f1o Hydrological Extremes: Contrasting Drought in Mozambique and Mudslides in Peru",
+    "publishedAt": "2026-12-23",
+    "description": "While individuals frequently check weather near me during local storms, global atmospheric phenomena like El Ni\u00f1o drive severe regional hydroclimate extremes ranging from prolonged agricultural droughts in Mozambique to fatal mudslides in Peru.",
+    "tags": [
+      "El Ni\u00f1o",
+      "Hydroclimate",
+      "Meteorology",
+      "Extreme Weather"
+    ],
+    "questions": [
+      {
+        "question": "In southern Mozambique's Guija district, what structural condition exacerbated the impact of the 90-day rainless period during El Ni\u00f1o?",
+        "choices": [
+          {
+            "text": "A lack of local irrigation infrastructure combined with degraded topsoil reduced soil moisture retention.",
+            "correct": true,
+            "explanation": "Smallholders in Guija rely almost exclusively on rain-fed crops in degraded soil, which depletes moisture rapidly when exposed to high atmospheric vapor pressure deficit.",
+            "source": {
+              "label": "El Ni\u00f1o\u2013linked drought robbing Mozambican farmers of livelihoods",
+              "url": "https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html"
+            }
+          },
+          {
+            "text": "An sudden influx of cold ocean currents from the Indian Ocean Dipole caused widespread frost.",
+            "correct": false,
+            "explanation": "The extreme crop loss was driven by prolonged lack of rainfall and intense surface heat baking degraded soils, not by ocean cold snaps or frost."
+          },
+          {
+            "text": "Over-reliance on automated subsurface drip irrigation flooded crop root zones.",
+            "correct": false,
+            "explanation": "Guija district smallholders lacked irrigation infrastructure entirely and depended on rain-fed agriculture."
+          },
+          {
+            "text": "Stomata opening uncontrollably caused plants to absorb dangerous amounts of excess carbon dioxide.",
+            "correct": false,
+            "explanation": "Under severe moisture stress, plants close their stomata to save water, which halts carbon dioxide intake and causes starvation."
+          }
+        ]
+      },
+      {
+        "question": "What fatal event occurred in the Peruvian Andes within a five-day window during El Ni\u00f1o-driven downpours?",
+        "choices": [
+          {
+            "text": "A dam outburst submerged several low-lying agricultural valleys, drowning dozens of workers.",
+            "correct": false,
+            "explanation": "The fatal incidents in Peru were caused by mountain mudslides sweeping away highway traffic, not dam failures."
+          },
+          {
+            "text": "At least 31 people were killed when a major mudslide pulverized a primary mountain highway transit corridor.",
+            "correct": true,
+            "explanation": "In a five-day window featuring two major mudslides, the second fatal slide swept vehicles into ravines along a key highway, claiming at least 31 lives.",
+            "source": {
+              "label": "At least 31 dead in new Peru mudslide linked to El Ni\u00f1o",
+              "url": "https://phys.org/news/2026-12-dead-peru-mudslide-linked-el.html"
+            }
+          },
+          {
+            "text": "A severe flash freeze blocked high-altitude mountain passes and isolated thousands of vehicles.",
+            "correct": false,
+            "explanation": "The disaster was driven by intense rainfall triggering torrential landslides (huaicos) down steep mountain slopes."
+          },
+          {
+            "text": "A coastal tsunami struck Andean transit highways following an offshore earthquake.",
+            "correct": false,
+            "explanation": "The tragedy was caused by rainfall-induced mudslides along high Andean mountain passes, not a tsunami."
+          }
+        ]
+      },
+      {
+        "question": "Why do precipitation anomalies over eastern subtropical South America during El Ni\u00f1o vary into typical, atypical, and non-typical seasonal patterns?",
+        "choices": [
+          {
+            "text": "The Walker circulation permanently shuts down, stopping all atmospheric wave propagation.",
+            "correct": false,
+            "explanation": "The Walker circulation shifts its rising and sinking branches during El Ni\u00f1o, but it does not permanently collapse."
+          },
+          {
+            "text": "Ground weather stations automatically smooth out regional anomalies using standardized satellite feeds.",
+            "correct": false,
+            "explanation": "Sparse ground station coverage actually makes it harder to resolve localized weather anomalies from satellite data."
+          },
+          {
+            "text": "Atmospheric Rossby wave paths interact with sea surface temperature anomalies in neighboring oceans like the Atlantic.",
+            "correct": true,
+            "explanation": "Rossby waves carrying moisture signals from the Pacific are bent and modified by sea surface temperature gradients in the Atlantic and other basins, leading to variable precipitation outcomes.",
+            "source": {
+              "label": "El Ni\u00f1o Southern Oscillation\u2010related precipitation anomaly variability over eastern subtropical South America: Atypical precipitation seasons",
+              "url": "https://doi.org/10.1002/joc.6559"
+            }
+          },
+          {
+            "text": "Pacific surface waters warm uniformly across the entire hemisphere, eliminating regional gradient differences.",
+            "correct": false,
+            "explanation": "El Ni\u00f1o involves shifting temperature gradients, and neighboring ocean basins also exhibit varying surface temperatures that alter atmospheric responses."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-23-09.html"
+  },
+  {
     "title": "Next-Generation Deep Space Technologies: Cryogenics, Spectrometry, and Quantum Communications",
     "publishedAt": "2026-12-21",
     "description": "This episode explores cutting-edge space technology demonstrations, including orbital cryogenic storage, Titan elemental mapping, and airborne quantum communications, amidst public focus on advanced tech infrastructure connected to nvidia stock unusual market trend.",
