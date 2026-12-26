@@ -1,5 +1,106 @@
 [
   {
+    "title": "Endurance on Mars: Curiosity's Record-Breaking Surface Mission",
+    "publishedAt": "2026-12-26",
+    "description": "NASA's Curiosity rover achieves the longest-operating surface mission record on Mars after exceeding 5,112 sols in Gale Crater while maintaining complex multi-week science planning schedules.",
+    "tags": [
+      "Mars Exploration",
+      "Curiosity Rover",
+      "Planetary Engineering",
+      "Space Science"
+    ],
+    "questions": [
+      {
+        "question": "During multi-week holiday breaks such as sols 5111 to 5124, how does the Curiosity team maintain operations while human ground crews are away?",
+        "choices": [
+          {
+            "text": "The team transmits a single command package covering 14 Martian days of automated, low-risk science tasks such as atmospheric monitoring.",
+            "correct": true,
+            "explanation": "The operational team front-loads targeting and safety checks into a single 14-sol command sequence, allowing the rover to conduct low-risk passive science without daily instructions from Earth.",
+            "source": {
+              "label": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+              "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+            }
+          },
+          {
+            "text": "The rover receives live tactical guidance beamed continuously via the Deep Space Network during the holiday break.",
+            "correct": false,
+            "explanation": "Ground crews step away after sending the multi-sol package, meaning Curiosity operates autonomously without waiting for daily instructions or real-time human tactical guidance."
+          },
+          {
+            "text": "The rover enters a complete shutdown mode to preserve baseline power, halting all atmospheric and imaging observations.",
+            "correct": false,
+            "explanation": "Rather than shutting down, Curiosity actively executes programmed science routines like measuring atmospheric dust and taking panoramic images throughout the unmonitored period."
+          },
+          {
+            "text": "Onboard AI dynamically plans and executes high-risk off-road drilling routes autonomously.",
+            "correct": false,
+            "explanation": "To avoid risk during long unmonitored periods, ground planners restrict Curiosity to passive, low-risk activities rather than dynamic off-road driving or high-stakes rock drilling."
+          }
+        ]
+      },
+      {
+        "question": "According to a long-term mission synthesis published in Space Science Reviews, what operational factors helped Curiosity maintain high scientific output despite physical degradation?",
+        "choices": [
+          {
+            "text": "Hardware upgrades installed by subsequent lander missions fully restored original drill and power capacities.",
+            "correct": false,
+            "explanation": "Curiosity operates continuously on Mars without mechanics, replacement parts, or hardware upgrades."
+          },
+          {
+            "text": "Advance planning, operational flexibility, and supportive team culture enabled adaptation to declining power and mechanical wear.",
+            "correct": true,
+            "explanation": "The synthesis highlights that creative operational adjustments, flexible planning, and strong team culture allowed the mission to sustain high scientific productivity despite declining RTG power and mechanical fatigue.",
+            "source": {
+              "label": "Mission Overview and Scientific Contributions from the Mars Science Laboratory Curiosity Rover After Eight Years of Surface Operations",
+              "url": "https://doi.org/10.1007/s11214-022-00882-7"
+            }
+          },
+          {
+            "text": "Fault-protection safety thresholds were disabled so complex laboratory instruments could run without interruption.",
+            "correct": false,
+            "explanation": "Curiosity continues to rely on strict fault-protection logic and conservative safety thresholds that abort sequence queues if anomalies occur."
+          },
+          {
+            "text": "The power supply was replaced with high-capacity solar arrays to reverse the exponential decay of plutonium-238.",
+            "correct": false,
+            "explanation": "Curiosity relies strictly on its original Multi-Mission Radioisotope Thermoelectric Generator (MMRTG), whose nuclear power output declines steadily over time."
+          }
+        ]
+      },
+      {
+        "question": "What key finding about mission knowledge retention was highlighted in an observational study published in the Journal of Knowledge Management?",
+        "choices": [
+          {
+            "text": "All critical mission knowledge is fully codified into automated software, preventing loss when staff leave.",
+            "correct": false,
+            "explanation": "The study revealed that despite codifying software and procedures, a primary portion of critical mission knowledge remains unwritten in individual human memories."
+          },
+          {
+            "text": "Ground-based simulations preserve 100% of institutional operational memory without requiring ongoing live mission operations.",
+            "correct": false,
+            "explanation": "Live mission management under real hazards creates unique institutional memory that ground-based simulations cannot replicate."
+          },
+          {
+            "text": "A primary portion of critical mission knowledge resides in individual memories, risking dissipation when team members depart.",
+            "correct": true,
+            "explanation": "The Journal of Knowledge Management study found that critical mission expertise resides largely in individuals' tacit memories, creating risk of knowledge loss as personnel migrate over a multi-year mission.",
+            "source": {
+              "label": "Learning from the Mars Rover Mission: scientific discovery, learning and memory",
+              "url": "https://doi.org/10.1108/13673270610656656"
+            }
+          },
+          {
+            "text": "Tacit operational memory automatically transfers across interplanetary network protocols without human intervention.",
+            "correct": false,
+            "explanation": "Tacit knowledge resides within human personnel, not in network protocols or automated data transfers."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-26-09.html"
+  },
+  {
     "title": "El Ni\u00f1o Hydrological Extremes: Contrasting Drought in Mozambique and Mudslides in Peru",
     "publishedAt": "2026-12-23",
     "description": "While individuals frequently check weather near me during local storms, global atmospheric phenomena like El Ni\u00f1o drive severe regional hydroclimate extremes ranging from prolonged agricultural droughts in Mozambique to fatal mudslides in Peru.",
