@@ -1,5 +1,105 @@
 [
   {
+    "title": "Adaptive Resilience and Emotional Vocalization in Social Animal Communities",
+    "publishedAt": "2026-12-28",
+    "description": "An investigation into how animal species employ emotional vocalizations, flexible reproductive hierarchies, and collective physiological defense to maintain group stability during environmental or social disruptions.",
+    "tags": [
+      "animal behavior",
+      "social resilience",
+      "ecological adaptation"
+    ],
+    "questions": [
+      {
+        "question": "According to animal behavior research cited in the podcast, how did juvenile ravens respond when observing conspecifics provided with a play setup?",
+        "choices": [
+          {
+            "text": "They precisely copied the exact object manipulation actions performed by the observed birds.",
+            "correct": false,
+            "explanation": "Incorrect. The transcript highlights that the observing ravens did not copy specific object play actions, but rather exhibited a general increase in movement and social play."
+          },
+          {
+            "text": "They increased their overall general movement and social play without directly mimicking the specific object play actions.",
+            "correct": true,
+            "explanation": "The juvenile raven study demonstrated emotional play contagion, where observing play triggered a broad, non-specific elevation in movement and social play rather than direct action copying.",
+            "source": {
+              "label": "Early evidence for emotional play contagion in juvenile ravens",
+              "url": "https://doi.org/10.1007/s10071-020-01466-0"
+            }
+          },
+          {
+            "text": "They displayed immediate territorial aggression to drive the observed birds away from the play setup.",
+            "correct": false,
+            "explanation": "Incorrect. The ravens exhibited positive play contagion by engaging in increased social play and movement rather than territorial aggression."
+          },
+          {
+            "text": "They reduced their movement to conserve energy until the observed play setup was free.",
+            "correct": false,
+            "explanation": "Incorrect. Observing play elevated general activity levels in the ravens rather than reducing their movement."
+          }
+        ]
+      },
+      {
+        "question": "According to demographic research on giant sea anemones discussed in the episode, what factor strongly drives host anemone population persistence?",
+        "choices": [
+          {
+            "text": "Rapid monthly asexual fission across small juvenile anemones.",
+            "correct": false,
+            "explanation": "Incorrect. Host anemone population stability relies on the survival and stasis of large individuals rather than rapid monthly fission."
+          },
+          {
+            "text": "The survival and stasis of large individual anemones, which have estimated turnover times of three to five years.",
+            "correct": true,
+            "explanation": "The study published in Marine and Freshwater Research showed that host anemone populations are heavily driven by the survival and stasis of large individuals with turnover times of 3 to 5 years.",
+            "source": {
+              "label": "Demographic modelling of giant sea anemones: population stability and effects of mutualistic anemonefish in the Jordanian Red Sea",
+              "url": "https://doi.org/10.1071/mf16361"
+            }
+          },
+          {
+            "text": "Continuous open-water immigration of non-breeding juvenile anemonefish.",
+            "correct": false,
+            "explanation": "Incorrect. While anemonefish live in the anemones, host population persistence itself is driven by the survival and stasis of large host individuals, not fish immigration."
+          },
+          {
+            "text": "Complete immunity of large sea anemones to ocean thermal stress.",
+            "correct": false,
+            "explanation": "Incorrect. Thermal stress causes anemones to bleach or shrink, meaning they are vulnerable to ocean warming rather than immune."
+          }
+        ]
+      },
+      {
+        "question": "How do honeybee colonies maintain thermal regulation when a significant portion of the worker population is impaired?",
+        "choices": [
+          {
+            "text": "Healthy workers abandon thermoregulation to prioritize foraging for food reserves.",
+            "correct": false,
+            "explanation": "Incorrect. Healthy workers step up their thermoregulation efforts rather than abandoning cooling tasks."
+          },
+          {
+            "text": "The queen bee actively reassigns specific resting workers to take over fanning duties.",
+            "correct": false,
+            "explanation": "Incorrect. Honeybee task reallocation is dynamic and decentralized, operating without central direction from a commander or queen."
+          },
+          {
+            "text": "Remaining healthy workers automatically scale up their individual cooling efforts by fanning longer and harder.",
+            "correct": true,
+            "explanation": "The episode explains that impaired worker populations trigger remaining healthy bees to scale up their cooling duty cycles through dynamic, decentralized task allocation.",
+            "source": {
+              "label": "Honeybees maintain cooling behavior even when some workers are impaired",
+              "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html"
+            }
+          },
+          {
+            "text": "The colony permanently lowers its target internal hive temperature below thirty-five degrees Celsius.",
+            "correct": false,
+            "explanation": "Incorrect. Honeybee workers fan intensely specifically to preserve the precise brood temperature target around 35 degrees Celsius."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2026-12-28-09.html"
+  },
+  {
     "title": "Endurance on Mars: Curiosity's Record-Breaking Surface Mission",
     "publishedAt": "2026-12-26",
     "description": "NASA's Curiosity rover achieves the longest-operating surface mission record on Mars after exceeding 5,112 sols in Gale Crater while maintaining complex multi-week science planning schedules.",
