@@ -1,5 +1,106 @@
 [
   {
+    "title": "Engineering Precision: Launch Stack Integration and Material Safety in Oxygen Environments",
+    "publishedAt": "2027-01-01",
+    "description": "As NASA prepares for upcoming low Earth orbit test objectives with the Space Launch System short stack, engineering evaluations and cryogenic propellant tanking procedural protocols structure the time count down to ensure mission safety.",
+    "tags": [
+      "Artemis III",
+      "Cryogenic Testing",
+      "Materials Science",
+      "Space Safety"
+    ],
+    "questions": [
+      {
+        "question": "According to guided wave testing under cryogenic conditions, what effect does extreme cold have on structural sensor monitoring systems?",
+        "choices": [
+          {
+            "text": "It induces spectrum distortion and alters strain transfer between sensors and the host structure.",
+            "correct": true,
+            "explanation": "Cryogenic temperatures cause embrittlement and thermal contraction, which induce spectrum distortion and alter how strain transfers between sensors and the launch vehicle structure.",
+            "source": {
+              "label": "Evaluation of a PZT/FBG guided wave system under cryogenic environment for reusable launch vehicle",
+              "url": "https://doi.org/10.58286/33864"
+            }
+          },
+          {
+            "text": "It increases material ductility while reducing overall structural stiffness across sensor mounting points.",
+            "correct": false,
+            "explanation": "Cryogenic cooling increases material stiffness and reduces ductility, rather than increasing ductility."
+          },
+          {
+            "text": "It completely eliminates acoustic dynamic stress waves by locking sensors into a static strain-free state.",
+            "correct": false,
+            "explanation": "Static tanking eliminates external dynamic forcing variables during testing, but cryogenic exposure itself alters sensor strain transfer and distorts wave spectra rather than eliminating acoustic stress waves."
+          },
+          {
+            "text": "It accelerates surface heat dissipation by increasing buoyant convection currents near sensor nodes.",
+            "correct": false,
+            "explanation": "Buoyant convection is a fluid dynamics phenomenon associated with warm fluid motion under gravity, not an effect of cryogenic cooling on sensor systems."
+          }
+        ]
+      },
+      {
+        "question": "Which specific material was evaluated by the NASA Engineering and Safety Center in empirical flammability tests for potential use in high-oxygen habitat environments?",
+        "choices": [
+          {
+            "text": "A commercial off-the-shelf grey twill fabric composed of a 93% Teijinconex aramid blend.",
+            "correct": true,
+            "explanation": "The NASA Engineering and Safety Center conducted empirical flammability testing on a commercial off-the-shelf grey twill fabric made from a 93% Teijinconex aramid blend to measure its ignition threshold and flame spread.",
+            "source": {
+              "label": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+              "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+            }
+          },
+          {
+            "text": "A custom-woven pure Nomex fabric designed exclusively for zero-gravity micro-combustion.",
+            "correct": false,
+            "explanation": "The tested material was a commercial off-the-shelf aramid blend containing 93% Teijinconex, not a custom pure Nomex weave."
+          },
+          {
+            "text": "A synthetic Kevlar mesh treated with external chemical fire-retardant sprays.",
+            "correct": false,
+            "explanation": "The evaluation focused on a 93% Teijinconex aramid twill fabric rather than a treated Kevlar mesh."
+          },
+          {
+            "text": "A high-density cotton-polyester canvas engineered for reduced-pressure habitats.",
+            "correct": false,
+            "explanation": "Standard cotton-polyester canvas was not the subject of this flammability study; NESC evaluated a 93% Teijinconex aramid twill blend."
+          }
+        ]
+      },
+      {
+        "question": "According to research on nonmetallic material flammability in oxygen-enriched environments, what environmental factors can exert a stronger influence on material flammability than oxygen concentration alone?",
+        "choices": [
+          {
+            "text": "External heat flux and pressure.",
+            "correct": true,
+            "explanation": "Published flammability research demonstrates that external heat flux and ambient pressure can exert a stronger influence on nonmetallic material ignition and flame spread than oxygen concentration alone.",
+            "source": {
+              "label": "Nonmetallic Material Flammability in Oxygen Enriched Atmospheres",
+              "url": "https://doi.org/10.1177/073490410001800303"
+            }
+          },
+          {
+            "text": "Gravitational acceleration and dynamic acoustic vibration.",
+            "correct": false,
+            "explanation": "While gravity alters buoyancy and acoustic vibrations affect mechanical stress, research specifically identifies external heat flux and pressure as key factors influencing flammability beyond oxygen percentage alone."
+          },
+          {
+            "text": "Buoyant convection currents and relative humidity levels.",
+            "correct": false,
+            "explanation": "Buoyancy affects convective cooling, but external heat flux and pressure are highlighted as having a dominant influence on nonmetallic flammability compared to oxygen concentration."
+          },
+          {
+            "text": "Light-time communication delay and optical surface albedo.",
+            "correct": false,
+            "explanation": "Light-time delay and surface albedo pertain to deep space navigation and optical tracking, not material flammability in oxygen-enriched atmospheres."
+          }
+        ]
+      }
+    ],
+    "transcriptUrl": "https://jfunk42.com/podcasts/science-brief/transcripts/2027-01-01-09.html"
+  },
+  {
     "title": "Adaptive Resilience and Emotional Vocalization in Social Animal Communities",
     "publishedAt": "2026-12-28",
     "description": "An investigation into how animal species employ emotional vocalizations, flexible reproductive hierarchies, and collective physiological defense to maintain group stability during environmental or social disruptions.",

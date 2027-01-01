@@ -10,7 +10,7 @@
     <description>Short, source-backed briefings on new discoveries in science, space, health, and technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 James Funk</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0000</lastBuildDate>
     <managingEditor>jfunk42app@gmail.com (James Funk)</managingEditor>
     <webMaster>jfunk42app@gmail.com (James Funk)</webMaster>
     <itunes:title>jFunk42 Science Brief</itunes:title>
@@ -31,6 +31,21 @@
       <title>jFunk42 Science Brief</title>
       <link>https://jfunk42.com/podcasts/science-brief/</link>
     </image>
+
+    <item>
+      <title>Engineering Precision: Launch Stack Integration and Material Safety in Oxygen Environments</title>
+      <description><![CDATA[As NASA prepares for upcoming low Earth orbit test objectives with the Space Launch System short stack, engineering evaluations and cryogenic propellant tanking procedural protocols structure the time count down to ensure mission safety.]]></description>
+      <content:encoded><![CDATA[<p>As NASA prepares for upcoming low Earth orbit test objectives with the Space Launch System short stack, engineering evaluations and cryogenic propellant tanking procedural protocols structure the time count down to ensure mission safety.</p><p><a href="https://jfunk42.com/podcast-quizzes/#Engineering%20Precision%3A%20Launch%20Stack%20Integration%20and%20Material%20Safety%20in%20Oxygen%20Environments">Read the sources and take the episode quiz.</a></p><p><a href="https://jfunk42.com/podcasts/science-brief/transcripts/2027-01-01-09.html">Read the full transcript.</a></p>]]></content:encoded>
+      <link>https://jfunk42.com/podcast-quizzes/#Engineering%20Precision%3A%20Launch%20Stack%20Integration%20and%20Material%20Safety%20in%20Oxygen%20Environments</link>
+      <guid isPermaLink="false">jfunk42-science-brief-2027-01-01-09</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <enclosure url="https://podcast.jfunk42.com/jfunk42-science-brief/episodes/2027-01-01-09.mp3" length="12361917" type="audio/mpeg"/>
+      <itunes:title>Engineering Precision: Launch Stack Integration and Material Safety in Oxygen Environments</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>20:59</itunes:duration>
+      <itunes:image href="https://podcast.jfunk42.com/jfunk42-science-brief/artwork/2027-01-01-09-cover.png"/>
+    </item>
 
     <item>
       <title>Adaptive Resilience and Emotional Vocalization in Social Animal Communities</title>
